@@ -1,0 +1,62 @@
+name: Voltwerk iOS
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'Voltwerk/**'
+      - 'Voltwerk.xcodeproj/**'
+      - 'Checks/**'
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: macos-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test learning data, calculations and circuit logic
+        run: |
+          set -euo pipefail
+          swiftc Voltwerk/Core.swift Checks/main.swift -o "$RUNNER_TEMP/checks"
+          "$RUNNER_TEMP/checks"
+      - name: Compile universal app for physical devices
+        run: |
+          set -euo pipefail
+          xcodebuild -quiet -project Voltwerk.xcodeproj -scheme Voltwerk -configuration Release -destination 'generic/platform=iOS' -derivedDataPath out CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+          mkdir Payload
+          ditto out/Build/Products/Release-iphoneos/Voltwerk.app Payload/Voltwerk.app
+          app=Payload/Voltwerk.app
+          test -s "$app/Wissen.json"
+          test -s "$app/Antrieb.jpg"
+          test "$(xcrun lipo -archs "$app/Voltwerk")" = arm64
+          /usr/bin/codesign --force --sign - --timestamp=none "$app"
+          /usr/bin/codesign --verify --strict "$app"
+          zip -qr Voltwerk.ipa Payload
+          unzip -tq Voltwerk.ipa
+          shasum -a 256 Voltwerk.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Voltwerk-iOS
+          path: Voltwerk.ipa
+          if-no-files-found: error
+      - name: Smoke test on iPhone and iPad
+        run: |
+          set -euo pipefail
+          xcodebuild -quiet -project Voltwerk.xcodeproj -scheme Voltwerk -configuration Debug -destination 'generic/platform=iOS Simulator' -derivedDataPath sim CODE_SIGNING_ALLOWED=NO build
+          for family in iPhone iPad; do
+            device=$(xcrun simctl list devices available -j | python3 -c 'import json,sys; devices=json.load(sys.stdin)["devices"]; print(next(d["udid"] for r in sorted(devices,reverse=True) if ".iOS-" in r for d in devices[r] if d["name"].startswith(sys.argv[1])))' "$family")
+            xcrun simctl boot "$device" || xcrun simctl bootstatus "$device" -b
+            xcrun simctl bootstatus "$device" -b
+            xcrun simctl install "$device" sim/Build/Products/Debug-iphonesimulator/Voltwerk.app
+            xcrun simctl launch "$device" de.voltwerk.lernen
+            sleep 5
+            xcrun simctl io "$device" screenshot "$family.png"
+            xcrun simctl terminate "$device" de.voltwerk.lernen
+            xcrun simctl shutdown "$device"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Simulator
+          path: '*.png'
