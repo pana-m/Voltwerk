@@ -1,0 +1,46 @@
+name: Device checks
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/devices.yml']
+permissions:
+  contents: read
+jobs:
+  device:
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [iPhone, iPad]
+    runs-on: macos-15
+    timeout-minutes: 12
+    env:
+      FAMILY: ${{ matrix.family }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Choose device and start simulator
+        run: |
+          set -euo pipefail
+          xcodebuild -version
+          xcrun simctl list devices available
+          target=$(xcrun simctl list devices available -j | python3 -c 'import json,sys; devices=json.load(sys.stdin)["devices"]; print(next(d["udid"] for r in sorted(devices, key=lambda x: ("iOS-18" in x, x),reverse=True) if ".iOS-" in r for d in devices[r] if d["name"].startswith(sys.argv[1])))' "$FAMILY")
+          echo "DEVICE=$target" >> "$GITHUB_ENV"
+          xcrun simctl boot "$target"
+      - name: Compile simulator binary
+        run: |
+          xcodebuild -quiet -project Voltwerk.xcodeproj -scheme Voltwerk -configuration Debug -sdk iphonesimulator -destination "id=$DEVICE" -derivedDataPath dist ARCHS=arm64 ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO build
+      - name: Install
+        run: |
+          xcrun simctl install "$DEVICE" dist/Build/Products/Debug-iphonesimulator/Voltwerk.app
+      - name: Launch and inspect the first screen
+        run: |
+          set -euo pipefail
+          xcrun simctl launch "$DEVICE" de.voltwerk.lernen
+          sleep 8
+          xcrun simctl io "$DEVICE" screenshot "$FAMILY.png"
+          xcrun simctl terminate "$DEVICE" de.voltwerk.lernen
+          xcrun simctl shutdown "$DEVICE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.family }}
+          path: '*.png'
