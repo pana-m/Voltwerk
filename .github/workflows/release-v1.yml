@@ -1,0 +1,63 @@
+name: Publish Voltwerk 1.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-v1.yml']
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: pana-m/Voltwerk
+      BUILD_ID: '49476267719'
+      BUILD_SHA: '712edfd096b6c908f489112b56223f21e9b749ce'
+      FILE_SHA: '8dc817f015a32807d435704a74b4a93e4c71f43d15acb8d35fba2159c91b851f'
+    steps:
+      - name: Require successful iOS checks for the selected source revision
+        run: |
+          set -euo pipefail
+          result=$(gh api "repos/$GH_REPO/actions/runs/$BUILD_ID" --jq '[.head_sha, .conclusion, .head_branch] | join(" ")')
+          test "$result" = "$BUILD_SHA success main"
+          gh run download "$BUILD_ID" -R "$GH_REPO" --name Voltwerk-iOS
+          test -s Voltwerk.ipa
+          echo "$FILE_SHA  Voltwerk.ipa" > Voltwerk.ipa.sha256
+          sha256sum --check Voltwerk.ipa.sha256
+          unzip -tq Voltwerk.ipa
+          python3 - <<'PY'
+          import zipfile,plistlib,json
+          with zipfile.ZipFile("Voltwerk.ipa") as z:
+              p="Payload/Voltwerk.app/"
+              info=plistlib.loads(z.read(p+"Info.plist"))
+              assert info["CFBundleIdentifier"]=="de.voltwerk.lernen"
+              assert set(info["UIDeviceFamily"])=={1,2}
+              assert info["MinimumOSVersion"]=="17.0"
+              assert info["CFBundleShortVersionString"]=="1.0"
+              assert len(z.read(p+"Voltwerk"))>50000
+              data=json.loads(z.read(p+"Wissen.json"))
+              assert len(data["lessons"])==82 and len(data["jobs"])==14
+              assert p+"embedded.mobileprovision" not in z.namelist()
+              print("iPhone + iPad bundle validated",info["CFBundleIdentifier"])
+          PY
+      - name: Publish the checked IPA and checksum
+        run: |
+          set -euo pipefail
+          cat > notes.md <<'END'
+          **Native Lern-App für iPhone und iPad ab iOS bzw. iPadOS 17**
+
+          Starte mit einem Kundenauftrag, prüfe deine Vermutung im Labor und schließe den Fall mit einer Wissensfrage ab. Der Lernstand bleibt lokal auf dem Gerät.
+
+          Enthalten sind 14 Praxisaufträge, 82 Kurzlektionen zu allen 13 Lernfeldern und ergänzenden Fächern, 28 interaktive Modelle, ein zerlegbarer 3D-Motor, acht Verdrahtungsübungen und ein durchsuchbares Lexikon. Die Rechenwerkstatt erzeugt neue Zahlen, das Training merkt sich Fehler.
+
+          **Installation**  
+          Lade Voltwerk.ipa herunter. Die Datei enthält eine technische Ad-hoc-Signatur ohne Apple-Bereitstellungsprofil. Vor der Installation auf einem regulären Gerät ist eine eigene gültige Signierung erforderlich. Alternativ lässt sich das Projekt mit dem eigenen Team in Xcode starten.
+
+          Die Simulationen sind vereinfachte Lernmodelle. Sie ersetzen keine Planung oder Prüfung einer realen Anlage.
+          END
+          gh release create v1.0.0 Voltwerk.ipa Voltwerk.ipa.sha256 --repo "$GH_REPO" --target "$BUILD_SHA" --title "Voltwerk 1.0 · Elektrotechnik lernen" --notes-file notes.md
+          mkdir check
+          gh release download v1.0.0 -R "$GH_REPO" -D check -p Voltwerk.ipa
+          echo "$FILE_SHA  check/Voltwerk.ipa" | sha256sum --check
