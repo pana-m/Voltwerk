@@ -1,0 +1,2670 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": "Grundlagen & Messtechnik",
+      "subtitle": "Schaltungen verstehen und Fehler eingrenzen",
+      "year": 1,
+      "hours": 80,
+      "icon": "bolt.fill"
+    },
+    {
+      "id": 2,
+      "title": "Installation & Planung",
+      "subtitle": "Schaltpläne, Leitungen und Arbeitsschutz",
+      "year": 1,
+      "hours": 80,
+      "icon": "lightbulb.fill"
+    },
+    {
+      "id": 3,
+      "title": "Steuern & Regeln",
+      "subtitle": "Kontakte, Speicher und Rückkopplung",
+      "year": 1,
+      "hours": 80,
+      "icon": "switch.2"
+    },
+    {
+      "id": 4,
+      "title": "IT & Netzwerke",
+      "subtitle": "Netzwerkdienste, Daten und Fehlersuche",
+      "year": 1,
+      "hours": 80,
+      "icon": "network"
+    },
+    {
+      "id": 5,
+      "title": "Netze & Schutztechnik",
+      "subtitle": "Wechselstrom, Verteilungen und Schutzmaßnahmen",
+      "year": 2,
+      "hours": 80,
+      "icon": "shield.fill"
+    },
+    {
+      "id": 6,
+      "title": "Messen & Diagnostizieren",
+      "subtitle": "Prüfziele, Signale und Fehlerbilder",
+      "year": 2,
+      "hours": 60,
+      "icon": "dial.medium"
+    },
+    {
+      "id": 7,
+      "title": "SPS & Automation",
+      "subtitle": "Programme, Zeitglieder und Abläufe",
+      "year": 2,
+      "hours": 80,
+      "icon": "cpu"
+    },
+    {
+      "id": 8,
+      "title": "Motoren & Antriebe",
+      "subtitle": "Drehfeld, Leistung und Anlauf",
+      "year": 2,
+      "hours": 60,
+      "icon": "gearshape.2.fill"
+    },
+    {
+      "id": 9,
+      "title": "Gebäudekommunikation",
+      "subtitle": "Busse, Datenpunkte und Signale",
+      "year": 3,
+      "hours": 100,
+      "icon": "antenna.radiowaves.left.and.right"
+    },
+    {
+      "id": 10,
+      "title": "Haustechnik",
+      "subtitle": "Licht, Wärme und Betriebsdaten",
+      "year": 3,
+      "hours": 100,
+      "icon": "house.fill"
+    },
+    {
+      "id": 11,
+      "title": "Energieversorgung",
+      "subtitle": "Erzeugung, Speicher und Elektromobilität",
+      "year": 3,
+      "hours": 80,
+      "icon": "sun.max.fill"
+    },
+    {
+      "id": 12,
+      "title": "Auftrag & Planung",
+      "subtitle": "Anforderungen, Kalkulation und Abnahme",
+      "year": 4,
+      "hours": 80,
+      "icon": "ruler.fill"
+    },
+    {
+      "id": 13,
+      "title": "Bestand & Instandhaltung",
+      "subtitle": "Änderungen sicher nachvollziehen",
+      "year": 4,
+      "hours": 60,
+      "icon": "wrench.and.screwdriver.fill"
+    },
+    {
+      "id": 14,
+      "title": "Wirtschaft & Beruf",
+      "subtitle": "WiSo, Verträge und Arbeitswelt",
+      "year": 5,
+      "hours": 0,
+      "icon": "eurosign.circle.fill"
+    },
+    {
+      "id": 15,
+      "title": "Berufsschule kompakt",
+      "subtitle": "Deutsch, Englisch, Politik, Ethik und Gesundheit",
+      "year": 5,
+      "hours": 0,
+      "icon": "books.vertical.fill"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "1-0",
+      "field": 1,
+      "title": "Spannung, Strom und Ladung",
+      "core": "Spannung ist Energie pro Ladung. Strom beschreibt, wie viel Ladung pro Sekunde einen Querschnitt passiert.",
+      "why": "Eine Quelle trennt Ladungen. Auch bei offenem Schalter kann eine Spannung bestehen. Erst der geschlossene leitende Weg erlaubt dauerhaften Strom.",
+      "example": "Eine Ladung von 6 C fließt gleichmäßig in 3 s. Teile 6 durch 3 und erhalte 2 A. Bei 12 V werden dabei 72 J übertragen.",
+      "trap": "Ein Verbraucher wandelt Energie um. In der Reihenschaltung fließt hinter ihm genauso viel Strom wie davor.",
+      "question": "Welche Stromstärke entspricht 15 C in 5 s?",
+      "choices": [
+        "3 A",
+        "75 A",
+        "0,33 A"
+      ],
+      "answer": "3 A",
+      "model": "ohm",
+      "formula": "I = ΔQ / Δt"
+    },
+    {
+      "id": "1-1",
+      "field": 1,
+      "title": "Ohmsches Gesetz",
+      "core": "Bei einem ohmschen Widerstand und konstanter Temperatur wächst der Strom proportional zur Spannung.",
+      "why": "Forme U = R · I nach I um, indem du beide Seiten durch R teilst. Für R teilst du stattdessen durch I.",
+      "example": "24 V an 120 Ω ergeben 24 / 120 = 0,2 A. Multipliziere für Milliampere mit 1.000. Das ergibt 200 mA.",
+      "trap": "Bei einer heißen Glühlampe ändert sich R. Du kannst einen Messpunkt auswerten, aber nicht mit demselben R die ganze Kennlinie vorhersagen.",
+      "question": "Wie viel Strom fließt bei 12 V und 600 Ω?",
+      "choices": [
+        "2 mA",
+        "50 mA",
+        "20 mA"
+      ],
+      "answer": "20 mA",
+      "model": "ohm",
+      "formula": "U = R · I"
+    },
+    {
+      "id": "1-2",
+      "field": 1,
+      "title": "Reihenschaltung",
+      "core": "In einem unverzweigten Weg ist die Stromstärke überall gleich. Die einzelnen Spannungsabfälle addieren sich.",
+      "why": "Setze U₁ = I · R₁ und U₂ = I · R₂ in U = U₁ + U₂ ein. Klammere I aus. Übrig bleibt die Summe der Widerstände.",
+      "example": "100 Ω und 200 Ω an 12 V ergeben 300 Ω. Es fließen 40 mA. Am ersten Widerstand fallen 4 V ab, am zweiten 8 V.",
+      "trap": "Am größeren Widerstand fällt die größere Spannung ab. Eine Unterbrechung stoppt den ganzen Stromkreis.",
+      "question": "100 Ω und 300 Ω in Reihe an 12 V. Was fällt an 300 Ω ab?",
+      "choices": [
+        "3 V",
+        "9 V",
+        "6 V"
+      ],
+      "answer": "9 V",
+      "model": "series",
+      "formula": "Rges = R₁ + R₂"
+    },
+    {
+      "id": "1-3",
+      "field": 1,
+      "title": "Parallelschaltung",
+      "core": "Parallele Zweige liegen an denselben beiden Knoten. Deshalb haben sie dieselbe Spannung.",
+      "why": "Am Knoten addieren sich die Zweigströme. Ersetze jeden Strom durch U / R und teile durch U. Die Leitwerte addieren sich.",
+      "example": "120 Ω und 60 Ω liegen an 12 V. Die Zweige führen 0,1 A und 0,2 A. Gesamtstrom 0,3 A ergibt Rges = 12 / 0,3 = 40 Ω.",
+      "trap": "Der Ersatzwiderstand muss kleiner sein als der kleinste positive Zweigwiderstand.",
+      "question": "Wie groß ist der Ersatzwiderstand von zweimal 80 Ω parallel?",
+      "choices": [
+        "40 Ω",
+        "160 Ω",
+        "80 Ω"
+      ],
+      "answer": "40 Ω",
+      "model": "parallel",
+      "formula": "1/Rges = 1/R₁ + 1/R₂"
+    },
+    {
+      "id": "1-4",
+      "field": 1,
+      "title": "Kirchhoff und Spannungsteiler",
+      "core": "An einem Knoten ist die Summe der zufließenden Ströme gleich der abfließenden. In einer geschlossenen Masche ist die vorzeichenrichtige Spannungssumme null.",
+      "why": "In einem unbelasteten Teiler bestimmt das Verhältnis des unteren Widerstands zur Summe die Ausgangsspannung. Eine Last liegt parallel zum unteren Widerstand.",
+      "example": "Zwei gleiche Widerstände teilen 12 V auf 6 V. Eine ebenso große Last halbiert den unteren Ersatzwiderstand. Nun liegen nur noch 4 V am Ausgang.",
+      "trap": "Ein Messgerät mit kleinem Eingangswiderstand belastet den Teiler merklich.",
+      "question": "Am Knoten kommen 2 A an. Ein Zweig führt 0,7 A ab. Wie viel bleibt für den zweiten?",
+      "choices": [
+        "2,7 A",
+        "0,35 A",
+        "1,3 A"
+      ],
+      "answer": "1,3 A",
+      "model": "series",
+      "formula": "U₂ = U · R₂ / (R₁ + R₂)"
+    },
+    {
+      "id": "1-5",
+      "field": 1,
+      "title": "Leistung und Arbeit",
+      "core": "Leistung ist umgesetzte Energie pro Zeit. Die elektrische Arbeit summiert die Leistung über die Zeit.",
+      "why": "Bei Gleichstrom gilt P = U · I. Mit U = R · I folgt P = I² · R. Doppelter Strom erzeugt bei gleichem R vierfache Verlustleistung.",
+      "example": "Ein 2-kW-Heizer läuft 45 Minuten. 45 / 60 = 0,75 h. Mit 2 · 0,75 erhältst du 1,5 kWh.",
+      "trap": "Watt ist eine Leistung. Die Rechnung bezahlt Energie in Kilowattstunden. 1 kWh entspricht 3,6 MJ.",
+      "question": "Wie viel Energie braucht ein 500-W-Gerät in 3 h?",
+      "choices": [
+        "1.500 kWh",
+        "1,5 kWh",
+        "0,167 kWh"
+      ],
+      "answer": "1,5 kWh",
+      "model": "ohm",
+      "formula": "W = P · t"
+    },
+    {
+      "id": "1-6",
+      "field": 1,
+      "title": "Mit dem Multimeter messen",
+      "core": "Im Simulator misst ein Voltmeter die Differenz zwischen zwei Punkten. Ein Amperemeter muss den zu messenden Zweigstrom führen.",
+      "why": "Ein Voltmeter soll kaum Strom aufnehmen und ist hochohmig. Ein Amperemeter soll kaum Spannung verlieren und ist niederohmig.",
+      "example": "Ein ideales Voltmeter parallel zu einem 12-V-Modellzweig zeigt 12 V. Ein ideales Amperemeter in Reihe mit 60 Ω zeigt 0,2 A.",
+      "trap": "Ein Strommessbereich parallel zur Quelle kann einen Kurzschluss verursachen. Widerstand nur an sicher spannungsfreien, entladenen Bauteilen messen.",
+      "question": "Warum ist ein Voltmeter hochohmig?",
+      "choices": [
+        "Es belastet den Zweig wenig",
+        "Es soll den Zweig kurzschließen",
+        "Es misst dadurch direkt Leistung"
+      ],
+      "answer": "Es belastet den Zweig wenig",
+      "model": "meter",
+      "formula": ""
+    },
+    {
+      "id": "1-7",
+      "field": 1,
+      "title": "Diode und LED",
+      "core": "Eine Diode leitet überwiegend in Durchlassrichtung. Bei einer LED entsteht dabei Licht.",
+      "why": "Oberhalb des Knies steigt der Strom stark. Im einfachen Modell übernimmt ein Vorwiderstand die übrige Spannung und begrenzt den Strom.",
+      "example": "5 V Quelle, 2 V LED und 10 mA Zielstrom. Der Widerstand übernimmt 3 V. 3 V / 0,01 A = 300 Ω, seine Verlustleistung beträgt 0,03 W.",
+      "trap": "Die Flussspannung hängt von Strom, Farbe und Temperatur ab. Für echte Auslegung gelten die Datenblattgrenzen.",
+      "question": "9 V Quelle, 3 V LED, 20 mA. Welcher rechnerische Vorwiderstand passt?",
+      "choices": [
+        "450 Ω",
+        "30 Ω",
+        "300 Ω"
+      ],
+      "answer": "300 Ω",
+      "model": "ohm",
+      "formula": "Rᵥ = (U − Uꜰ) / I"
+    },
+    {
+      "id": "1-8",
+      "field": 1,
+      "title": "Kondensator und Zeitkonstante",
+      "core": "Ein Kondensator speichert Energie im elektrischen Feld. Seine Spannung ändert sich bei endlichem Strom stetig.",
+      "why": "Beim Laden über R sinkt die treibende Differenz zwischen Quelle und Kondensator. Deshalb steigt die Spannung anfangs schnell und dann immer langsamer.",
+      "example": "10 kΩ mal 100 µF ergeben 10.000 · 0,0001 = 1 s. Nach einer Zeitkonstante liegen etwa 63 % der Endspannung an, nach fünf über 99 %.",
+      "trap": "Ein geladener Kondensator kann nach dem Trennen noch gefährliche Energie speichern.",
+      "question": "Was passiert mit τ, wenn nur R verdoppelt wird?",
+      "choices": [
+        "τ halbiert sich",
+        "τ verdoppelt sich",
+        "τ bleibt gleich"
+      ],
+      "answer": "τ verdoppelt sich",
+      "model": "rc",
+      "formula": "τ = R · C"
+    },
+    {
+      "id": "2-0",
+      "field": 2,
+      "title": "Die fünf Sicherheitsregeln",
+      "core": "Die Reihenfolge lautet Freischalten, gegen Wiedereinschalten sichern, Spannungsfreiheit feststellen, erden und kurzschließen, benachbarte unter Spannung stehende Teile abdecken oder abschranken.",
+      "why": "Ausschalten allein beweist keine Spannungsfreiheit. Verwechslungen, weitere Einspeisungen oder Rückspeisung sind möglich. Eine Fachkraft beurteilt die konkrete Anlage und die Anwendung der Regeln.",
+      "example": "Ein Speicher kann trotz getrennter Netzeinspeisung Energie liefern. Bei unklarer Einspeisung Arbeit stoppen und die verantwortliche Elektrofachkraft einbeziehen.",
+      "trap": "In der Niederspannung ist ein geeigneter zweipoliger Spannungsprüfer vorgesehen. Die Funktion ist vor und nach dem Einsatz zu prüfen. Ein einpoliger Phasenprüfer genügt nicht.",
+      "question": "Was steht direkt vor dem Feststellen der Spannungsfreiheit?",
+      "choices": [
+        "Erden und kurzschließen",
+        "Gegen Wiedereinschalten sichern",
+        "Benachbarte Teile abdecken"
+      ],
+      "answer": "Gegen Wiedereinschalten sichern",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "2-1",
+      "field": 2,
+      "title": "Pläne lesen",
+      "core": "Der Installationsplan zeigt den Ort. Der Stromlaufplan zeigt Funktionswege. Der Anschlussplan ordnet einzelnen Klemmen Verbindungen zu.",
+      "why": "Im aufgelösten Stromlaufplan können Spule und Kontakte getrennt liegen. Das Betriebsmittelkennzeichen stellt den Zusammenhang her.",
+      "example": "Eine Spule trägt K1. Ein an anderer Stelle gezeichneter Schließer K1 wird durch dieselbe Spule betätigt. Der Kontakt liegt im Ruhezustand offen.",
+      "trap": "Kreuzende Linien sind nicht automatisch verbunden. Achte auf Verbindungspunkte, Legende und die dargestellte Grundstellung.",
+      "question": "Wo suchst du die räumliche Position eines Tasters?",
+      "choices": [
+        "Installationsplan",
+        "Aufgelöster Stromlaufplan",
+        "Funktionsgleichung"
+      ],
+      "answer": "Installationsplan",
+      "model": "logic",
+      "formula": ""
+    },
+    {
+      "id": "2-2",
+      "field": 2,
+      "title": "Lichtschaltungen",
+      "core": "Ein Ausschalter öffnet einen Weg. Bei zwei Wechslern wählt jeder eine von zwei korrespondierenden Verbindungen.",
+      "why": "Bei geraden Korrespondierenden besteht Durchgang, wenn beide Wechsler denselben Weg wählen. Ein Kreuzschalter dazwischen vertauscht die beiden Wege.",
+      "example": "Im Labor liegt S1 auf A und S2 auf B. Die Lampe bleibt aus. Schalte nur S2 auf A. Der Weg ist geschlossen.",
+      "trap": "Die Stellung der Wippe allein verrät bei einer Wechselschaltung den Zustand der Lampe nicht.",
+      "question": "Was bewirkt ein einzelner Wechsel bei einer intakten Wechselschaltung?",
+      "choices": [
+        "Das Licht geht immer an",
+        "Die Spannung halbiert sich",
+        "Der Lichtzustand kehrt sich um"
+      ],
+      "answer": "Der Lichtzustand kehrt sich um",
+      "model": "w:3",
+      "formula": ""
+    },
+    {
+      "id": "2-3",
+      "field": 2,
+      "title": "Leitungswiderstand und Spannungsfall",
+      "core": "Ein längerer Leiter hat mehr Widerstand. Ein größerer Querschnitt bietet mehr parallele Strompfade.",
+      "why": "Im einfachen Gleichstrommodell müssen Hinweg und Rückweg berücksichtigt werden. Für Kupfer bei 20 °C rechnen wir näherungsweise mit ρ = 0,0178 Ω·mm²/m.",
+      "example": "20 m einfache Länge, 2,5 mm² und 10 A. Die Schleife misst 40 m. R = 0,0178 · 40 / 2,5 = 0,2848 Ω. Der Spannungsfall beträgt 2,848 V.",
+      "trap": "Bei Drehstrom, höheren Temperaturen und Blindanteilen ändern sich die Ansätze. Ein Spannungsfall allein bestimmt keinen zulässigen Querschnitt.",
+      "question": "Was geschieht mit ΔU bei doppeltem Querschnitt und gleichem Strom?",
+      "choices": [
+        "ΔU verdoppelt sich",
+        "ΔU halbiert sich",
+        "ΔU bleibt gleich"
+      ],
+      "answer": "ΔU halbiert sich",
+      "model": "line",
+      "formula": "ΔU = 2 · ρ · l · I / A"
+    },
+    {
+      "id": "2-4",
+      "field": 2,
+      "title": "Leitung und Überlastschutz",
+      "core": "Ib ist der Betriebsstrom, In der Bemessungsstrom der Schutzeinrichtung und Iz die zulässige Dauerstrombelastbarkeit der Leitung unter den tatsächlichen Bedingungen.",
+      "why": "Verlegeart, Temperatur, belastete Adern und Häufung beeinflussen Iz. Zusätzlich zur Stromregel ist die Auslösebedingung I₂ ≤ 1,45 · Iz zu prüfen.",
+      "example": "Im Rechenfall beträgt der Tabellenwert 20 A, der vorgegebene Faktor 0,75. Iz sinkt auf 15 A. Ein Schutzorgan mit 16 A verletzt bereits die erste Bedingung.",
+      "trap": "Kurzschlussfestigkeit, Abschaltung, Spannungsfall und weitere Vorgaben bleiben getrennte Nachweise. Werte nie pauschal einem Querschnitt zuordnen.",
+      "question": "Ib = 12 A, In = 16 A und Iz = 14 A. Wo liegt der Fehler?",
+      "choices": [
+        "In ist größer als Iz",
+        "Ib ist kleiner als In",
+        "Iz ist größer als Ib"
+      ],
+      "answer": "In ist größer als Iz",
+      "model": "line",
+      "formula": "Ib ≤ In ≤ Iz"
+    },
+    {
+      "id": "2-5",
+      "field": 2,
+      "title": "Baustelle und Materialplanung",
+      "core": "Vor der Planung klärst du Leitungswege, Untergrund, Brandschutz, Schnittstellen zu anderen Gewerken und mögliche Gefahrstoffe.",
+      "why": "Bei Verdacht auf Asbest darf die Arbeit den Stoff nicht freisetzen. Unterbrechen, Bereich sichern und die verantwortliche Stelle zur Klärung einschalten.",
+      "example": "Eine geplante Trasse kreuzt eine unbekannte Altbauplatte. Erfassung und Freigabe gehen der Bearbeitung voraus. Eine alternative Trasse kann den Eingriff vermeiden.",
+      "trap": "Ein Foto oder das Aussehen der Platte schließt Asbest nicht sicher aus.",
+      "question": "Wie gehst du mit einem ungeklärten Asbestverdacht um?",
+      "choices": [
+        "Eine Probebohrung machen",
+        "Nur langsamer bohren",
+        "Arbeit stoppen und abklären lassen"
+      ],
+      "answer": "Arbeit stoppen und abklären lassen",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "3-0",
+      "field": 3,
+      "title": "Schließer und Öffner",
+      "core": "Ein Schließer ist in Ruhe offen. Ein Öffner ist in Ruhe leitend. Die Betätigung kehrt den Zustand um.",
+      "why": "Die Bezeichnung bezieht sich auf den unbetätigten Zustand. Ein Taster kehrt beim Loslassen zurück, ein rastender Schalter behält seine Stellung.",
+      "example": "Bei einem Öffnertaster ist der Signalweg in Ruhe geschlossen. Ein Tastendruck trennt ihn. Eine unterbrochene Ader kann dasselbe Eingangssignal erzeugen.",
+      "trap": "Ein offener Eingang beweist weder einen Tastendruck noch eine bestimmte Fehlerursache.",
+      "question": "Wann leitet ein idealer Schließertaster?",
+      "choices": [
+        "Nur in Ruhe",
+        "In beiden Stellungen",
+        "Während der Betätigung"
+      ],
+      "answer": "Während der Betätigung",
+      "model": "w:1",
+      "formula": ""
+    },
+    {
+      "id": "3-1",
+      "field": 3,
+      "title": "UND, ODER und Exklusiv-ODER",
+      "core": "Zwei Schließer in Reihe ergeben UND. Zwei parallele Schließer bilden ein einschließendes ODER.",
+      "why": "Bei UND müssen beide Wegelemente leiten. Bei ODER genügt ein Zweig. XOR verlangt genau einen aktiven Eingang.",
+      "example": "A = 1 und B = 1 ergibt bei UND und ODER jeweils 1. XOR ergibt 0. Probiere alle vier Kombinationen im Modell.",
+      "trap": "Das Wort „oder“ kann im Alltag auch „entweder oder“ heißen. Eine Wahrheitstabelle beseitigt die Mehrdeutigkeit.",
+      "question": "Welche Funktion liefert bei 11 den Wert 0 und bei 10 den Wert 1, ebenso bei 01?",
+      "choices": [
+        "UND",
+        "XOR",
+        "ODER"
+      ],
+      "answer": "XOR",
+      "model": "logic",
+      "formula": ""
+    },
+    {
+      "id": "3-2",
+      "field": 3,
+      "title": "Relais, Schütz und Selbsthaltung",
+      "core": "Eine erregte Spule bewegt Kontakte. Ein eigener Hilfsschließer parallel zum Starttaster hält den Spulenstrom nach dem Loslassen aufrecht.",
+      "why": "Der Stopptaster im Modell ist ein Öffner im gemeinsamen Weg. Wenn er öffnet, fällt die Spule ab. Damit öffnet auch der Hilfskontakt.",
+      "example": "Drücke Start, lasse los und beobachte K1. Unterbrich dann mit Stopp. Nach dem Loslassen von Stopp fehlt der geschlossene Startweg.",
+      "trap": "Eine einfache Selbsthaltung erfüllt für sich keine nachgewiesene Sicherheitsfunktion. Die Kontaktbelastbarkeit richtet sich nach der Last.",
+      "question": "Welcher Kontakt übernimmt nach dem Loslassen von Start?",
+      "choices": [
+        "Eigener Hilfsschließer",
+        "Parallel liegender Öffner",
+        "Gemeinsamer Stopptaster"
+      ],
+      "answer": "Eigener Hilfsschließer",
+      "model": "w:6",
+      "formula": ""
+    },
+    {
+      "id": "3-3",
+      "field": 3,
+      "title": "Steuerung oder Regelung",
+      "core": "Eine Steuerung wirkt nach Vorgabe. Bei der Regelung beeinflusst der gemessene Istwert über einen Sollwertvergleich die Stellgröße.",
+      "why": "Die Differenz aus Soll und Ist heißt Regelabweichung. Der Regler verändert über das Stellglied die Strecke. Störungen ändern den Istwert.",
+      "example": "Ein Heizprogramm läuft jeden Morgen 20 Minuten. Mit Raumfühler und Sollwertvergleich kann die Heizung zusätzlich auf ein offenes Fenster reagieren.",
+      "trap": "Ein Sensor allein macht noch keinen Regelkreis. Entscheidend ist die Rückführung der beeinflussten Größe.",
+      "question": "Sollwert 21 °C und Istwert 18 °C. Wie hoch ist die Regelabweichung?",
+      "choices": [
+        "−3 K",
+        "39 K",
+        "3 K"
+      ],
+      "answer": "3 K",
+      "model": "tank",
+      "formula": "e = w − x"
+    },
+    {
+      "id": "4-0",
+      "field": 4,
+      "title": "IP-Adressen und Subnetze",
+      "core": "Eine IPv4-Adresse hat 32 Bit. Die Präfixlänge gibt an, wie viele vordere Bits das Netz bezeichnen.",
+      "why": "Bei /24 bleiben 8 Hostbits. Es gibt 2⁸ Adressen. In einem üblichen /24 sind Netzadresse und Broadcast nicht an Endgeräte zu vergeben.",
+      "example": "192.168.10.27/24 und 192.168.10.99/24 liegen im selben Netz. Zu 192.168.11.5 führt bei dieser Maske der Weg über einen Router.",
+      "trap": "Ein gleiches erstes Oktett reicht nicht für die Entscheidung. Vergleiche die Netzanteile mit der Maske.",
+      "question": "Wie viele regulär vergebbare Hostadressen bietet ein /26?",
+      "choices": [
+        "62",
+        "64",
+        "254"
+      ],
+      "answer": "62",
+      "model": "ip",
+      "formula": "Adressen = 2^(32 − Präfix)"
+    },
+    {
+      "id": "4-1",
+      "field": 4,
+      "title": "Switch, Router und Dienste",
+      "core": "Ein Switch vermittelt im lokalen Ethernet anhand von MAC-Adressen. Ein Router verbindet IP-Netze.",
+      "why": "DHCP liefert eine Netzkonfiguration. Ein DNS-Resolver ermittelt Adressen zu Namen. Das Standardgateway ist der nächste Router für Ziele ohne speziellere Route.",
+      "example": "Ein Gerät erreicht den Server per IP, aber nicht über den bekannten Namen. Prüfe zuerst die Namensauflösung und den verwendeten DNS-Server.",
+      "trap": "Ein leuchtender Link belegt eine physische Verbindung. Er beweist weder eine korrekte IP noch eine funktionierende Anwendung.",
+      "question": "Welcher Dienst verteilt automatisch IP-Konfigurationen?",
+      "choices": [
+        "DNS",
+        "HTTPS",
+        "DHCP"
+      ],
+      "answer": "DHCP",
+      "model": "ip",
+      "formula": ""
+    },
+    {
+      "id": "4-2",
+      "field": 4,
+      "title": "Übertragungswege und PoE",
+      "core": "Kupfer überträgt elektrische Signale. Glasfaser überträgt Licht und bietet zwischen den Faserenden galvanische Trennung.",
+      "why": "Bei Power over Ethernet teilen sich Daten und Versorgung den Leitungsweg. Entscheidend sind der unterstützte Standard, die Leistung pro Port und das Gesamtbudget.",
+      "example": "Vier Geräte benötigen laut Plan je 12 W am Switch. 4 · 12 = 48 W. Bei 60 W Budget bleiben rechnerisch 12 W für weitere Lasten.",
+      "trap": "Die Summe der Port-Maximalleistungen kann das Gesamtbudget überschreiten. Verluste und Spitzen müssen berücksichtigt sein.",
+      "question": "Sechs Ports benötigen jeweils 9 W. Welches Budget ist rechnerisch mindestens nötig?",
+      "choices": [
+        "45 W",
+        "54 W",
+        "15 W"
+      ],
+      "answer": "54 W",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "4-3",
+      "field": 4,
+      "title": "Daten und Wiederherstellung",
+      "core": "Datensparsamkeit reduziert erfasste personenbezogene Daten. Zugriffsbeschränkung, Aktualisierungen und Sicherungen schützen unterschiedliche Ziele.",
+      "why": "Eine getrennte Sicherung hilft nach Verlust. Erst eine erfolgreiche Testwiederherstellung zeigt, ob Konfiguration, Schlüssel und Version zusammenpassen.",
+      "example": "Vor einer Änderung sicherst du eine freigegebene Konfiguration. Auf einem Testsystem prüfst du, ob Zuordnungen und Funktionen wieder verfügbar sind.",
+      "trap": "Eine laufende Synchronisation kann auch versehentlich gelöschte Dateien entfernen. Sie ersetzt keine unabhängige Sicherung.",
+      "question": "Was belegt die Nutzbarkeit einer Sicherung am besten?",
+      "choices": [
+        "Erfolgreiche Testwiederherstellung",
+        "Ein neuer Dateiname",
+        "Ein grünes Netzwerksymbol"
+      ],
+      "answer": "Erfolgreiche Testwiederherstellung",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "5-0",
+      "field": 5,
+      "title": "Sinus und Effektivwert",
+      "core": "Der Effektivwert erzeugt an einem ohmschen Widerstand dieselbe mittlere Wärmeleistung wie ein gleich großer Gleichwert.",
+      "why": "Weil P = I² · R gilt, quadrierst du die Momentanwerte, bildest den Mittelwert über eine Periode und ziehst die Wurzel. Das Sinusquadrat hat den Mittelwert ½.",
+      "example": "230 V effektiv entsprechen 230 · √2 ≈ 325 V Spitze. Bei 50 Hz dauert eine Periode 1 / 50 s = 20 ms.",
+      "trap": "Der einfache Mittelwert eines symmetrischen Sinus ist null. Der Faktor √2 gilt nur für den reinen Sinus ohne Gleichanteil.",
+      "question": "Welche Spitze gehört zu 24 V effektiv bei Sinusform?",
+      "choices": [
+        "12 V",
+        "33,94 V",
+        "16,97 V"
+      ],
+      "answer": "33,94 V",
+      "model": "wave",
+      "formula": "Ueff = Û / √2"
+    },
+    {
+      "id": "5-1",
+      "field": 5,
+      "title": "Spule und Kondensator im Wechselstrom",
+      "core": "Die ideale Spule bremst Stromänderungen. Beim idealen Kondensator muss für eine schnelle Spannungsänderung viel Ladung bewegt werden.",
+      "why": "An der Spule eilt die Spannung dem Strom um 90° voraus. Am Kondensator eilt der Strom vor. Die Blindwiderstände wirken in der Reihenschaltung daher gegensinnig.",
+      "example": "0,1 H bei 50 Hz ergeben XL = 31,42 Ω. Bei 100 µF ergeben sich XC = 31,83 Ω. Der verbleibende Blindanteil ist leicht kapazitiv.",
+      "trap": "µF werden vor dem Einsetzen durch eine Million geteilt. Das Vorzeichen von XL − XC sagt dir die Richtung der Phasenverschiebung.",
+      "question": "Was passiert mit XC bei doppelter Frequenz?",
+      "choices": [
+        "XC halbiert sich",
+        "XC verdoppelt sich",
+        "XC bleibt gleich"
+      ],
+      "answer": "XC halbiert sich",
+      "model": "imp",
+      "formula": "XL = 2πfL     XC = 1/(2πfC)"
+    },
+    {
+      "id": "5-2",
+      "field": 5,
+      "title": "Impedanz und Phasenwinkel",
+      "core": "In einer linearen Reihenschaltung stehen Wirkwiderstand R und resultierender Blindwiderstand X rechtwinklig aufeinander.",
+      "why": "Bilde X = XL − XC. Aus Pythagoras folgt Z² = R² + X². Um bei einer RL-Reihe XL zu isolieren, ziehe R² ab und dann die positive Wurzel.",
+      "example": "Z = 50 Ω und R = 30 Ω ergeben XL = √(2.500 − 900) = 40 Ω. arctan(40 / 30) im Gradmodus ergibt 53,13°.",
+      "trap": "Die Differenz Z − R wäre 20 Ω und damit falsch. Der Betrag allein verrät nicht, ob die Last induktiv oder kapazitiv ist.",
+      "question": "Eine RL-Reihe hat R = 6 Ω und Z = 10 Ω. Wie groß ist XL?",
+      "choices": [
+        "4 Ω",
+        "16 Ω",
+        "8 Ω"
+      ],
+      "answer": "8 Ω",
+      "model": "imp",
+      "formula": "Z = √(R² + X²)"
+    },
+    {
+      "id": "5-3",
+      "field": 5,
+      "title": "Wirk-, Blind- und Scheinleistung",
+      "core": "Bei sinusförmigen Größen ist S das Produkt der Effektivwerte von U und I. Der in Phase liegende Anteil liefert Wirkleistung.",
+      "why": "P = S · cos φ beschreibt umgesetzte Leistung. Q = S · sin φ beschreibt pendelnde Energie pro Zeit. Im Zeigerbild stehen P und Q senkrecht.",
+      "example": "Einphasig 230 V und 5 A ergeben 1.150 VA. Mit cos φ = 0,8 folgen 920 W. Aus √(1.150² − 920²) erhältst du 690 var als Betrag.",
+      "trap": "Bei verzerrten Strömen genügt der Verschiebungsfaktor allein nicht zur Bestimmung des gesamten Leistungsfaktors.",
+      "question": "Welche Scheinleistung gehört zu 800 W und cos φ = 0,8 bei Sinusform?",
+      "choices": [
+        "640 VA",
+        "1.000 VA",
+        "1.600 VA"
+      ],
+      "answer": "1.000 VA",
+      "model": "power",
+      "formula": "S² = P² + Q²"
+    },
+    {
+      "id": "5-4",
+      "field": 5,
+      "title": "Drehstrom und Verkettung",
+      "core": "Drei sinusförmige Strangspannungen sind um je 120° versetzt. Die Spannung zwischen zwei Außenleitern ist ihre vektorielle Differenz.",
+      "why": "Im symmetrischen Stern ergibt die Differenz den Faktor √3. Für symmetrische Lasten ist P die Summe dreier gleicher Strangleistungen.",
+      "example": "400 V zwischen den Außenleitern entsprechen rund 231 V gegen den Sternpunkt. Bei 10 A Leiterstrom und cos φ = 0,8 erhältst du 5,54 kW.",
+      "trap": "In die verkettete Formel gehören Außenleiterspannung und Leiterstrom. 120° entsprechen einem Drittel der Periodendauer.",
+      "question": "Wie weit liegen die drei Phasen zeitlich bei 50 Hz auseinander?",
+      "choices": [
+        "6,67 ms",
+        "10 ms",
+        "20 ms"
+      ],
+      "answer": "6,67 ms",
+      "model": "three",
+      "formula": "P = √3 · ULL · I · cos φ"
+    },
+    {
+      "id": "5-5",
+      "field": 5,
+      "title": "TN, TT und IT",
+      "core": "Im TN-System führt der metallische Schutzpfad zum geerdeten Quellenpunkt. Im TT-System haben die Körper der Anlage einen vom Betriebserder unabhängigen Erder.",
+      "why": "TN-S führt PE und N getrennt, TN-C vereint die Funktionen im PEN. Bei IT ist die Quelle von Erde getrennt oder hochohmig gekoppelt. Eine Isolationsüberwachung kann den ersten Fehler melden.",
+      "example": "Im TT-Fall kann die Erdverbindung den Fehlerstrom so begrenzen, dass ein reiner Überstromschutz zu spät reagiert.",
+      "trap": "Die Netzform folgt aus den Erdungs- und Leiterverhältnissen. Aderfarben allein belegen sie nicht.",
+      "question": "Wo sind Schutz- und Neutralleiterfunktion im betrachteten Abschnitt kombiniert?",
+      "choices": [
+        "TN-S",
+        "TT",
+        "TN-C"
+      ],
+      "answer": "TN-C",
+      "model": "loop",
+      "formula": ""
+    },
+    {
+      "id": "5-6",
+      "field": 5,
+      "title": "FI, LS und FI/LS",
+      "core": "Ein RCD vergleicht alle aktiven Leiter über einen Summenstromwandler. Ein außerhalb zurückfließender Anteil erzeugt einen Differenzstrom.",
+      "why": "Ein LS schützt vor Überstrom. Sein thermischer Auslöser reagiert zeitabhängig auf Überlast, der magnetische sehr schnell auf hohe Kurzschlussströme. Ein RCBO kombiniert beide Funktionen.",
+      "example": "Im Einphasenfall fließen 5,000 A hin und 4,967 A zurück. Es fehlen 33 mA. Ein LS erkennt darin keine Überlast.",
+      "trap": "Ein reiner FI hat keinen eingebauten Überlastschutz. Er erfasst auch nicht jede gefährliche Berührung, etwa bei vollständig ausgeglichenem Rückstrom.",
+      "question": "Was ist bei einem FI mit 40 A und 30 mA der Bemessungsdifferenzstrom?",
+      "choices": [
+        "40 A",
+        "30 mA",
+        "0,75 A"
+      ],
+      "answer": "30 mA",
+      "model": "rcd",
+      "formula": "IΔ = Betrag der Stromsumme"
+    },
+    {
+      "id": "5-7",
+      "field": 5,
+      "title": "Selektivität und Kennlinien",
+      "core": "Selektivität soll bei einem Fehler nur den betroffenen Anlagenteil abschalten. Dafür vergleichst du Zeit und Auslösestrom beider Geräte.",
+      "why": "Bei RCDs werden Zeitstaffelung, Fehlerstromtypen und Bemessungsdifferenzströme gemeinsam bewertet. Für Überstromschutz sind Kennlinien und Herstellerangaben zum Kurzschlussbereich wichtig.",
+      "example": "Zwei unverzögerte 30-mA-RCDs in Reihe sehen denselben nachgelagerten Fehlerstrom. Welcher zuerst öffnet, ist dadurch nicht festgelegt.",
+      "trap": "Größerer Nennstrom allein belegt keine Selektivität. Prüfe, für welchen Fehlerstrombereich eine Kombination nachgewiesen ist.",
+      "question": "Warum sind zwei gleiche unverzögerte RCDs nicht sicher selektiv?",
+      "choices": [
+        "Ihre Auslösebereiche überlappen",
+        "Sie teilen den Fehlerstrom immer halb",
+        "Nur der erste sieht einen Fehler"
+      ],
+      "answer": "Ihre Auslösebereiche überlappen",
+      "model": "rcd",
+      "formula": ""
+    },
+    {
+      "id": "5-8",
+      "field": 5,
+      "title": "Schleifenimpedanz im TN-System",
+      "core": "Bei einem Körperschluss bestimmt die gesamte Fehlerschleife den erreichbaren Fehlerstrom. Je höher ihre Impedanz, desto kleiner wird dieser Strom.",
+      "why": "Im vereinfachten Nachweis ist Ia der Strom, der die Abschaltung in der geforderten Zeit auslöst. Er folgt aus der Kennlinie und der Zeitvorgabe.",
+      "example": "Mit vorgegebenem Ia = 80 A und U₀ = 230 V ist der reine Rechengrenzwert 230 / 80 = 2,875 Ω. Bei 4 Ω ergäben sich nur 57,5 A.",
+      "trap": "Das ist kein Freigabewert für Messungen. Temperatur, Messunsicherheit, Netzbedingungen und die konkrete Schutzmaßnahme gehören zur Beurteilung.",
+      "question": "Welche Folge hat eine höhere Schleifenimpedanz bei gleicher Spannung?",
+      "choices": [
+        "Mehr Fehlerstrom",
+        "Immer schnellere Abschaltung",
+        "Weniger Fehlerstrom"
+      ],
+      "answer": "Weniger Fehlerstrom",
+      "model": "loop",
+      "formula": "Zs · Ia ≤ U₀"
+    },
+    {
+      "id": "5-9",
+      "field": 5,
+      "title": "Schutzklassen und IP-Code",
+      "core": "Schutzklasse I nutzt den Schutzleiter für berührbare leitfähige Körper. II setzt auf doppelte oder verstärkte Isolierung. III beruht auf Schutzkleinspannung unter den zugehörigen Bedingungen.",
+      "why": "Der IP-Code beschreibt den Gehäuseschutz. Die erste Kennziffer betrifft Zugang und feste Fremdkörper, die zweite Wasser.",
+      "example": "Ein Gerät mit Doppelquadrat und IP44 ist schutzisoliert und gegen Spritzwasser sowie feste Fremdkörper ab 1 mm geschützt.",
+      "trap": "IP44 sagt nichts über die Schutzklasse. Ein Kunststoffgehäuse allein beweist Schutzklasse II nicht.",
+      "question": "Welche Kennzeichnung steht für Schutzklasse II?",
+      "choices": [
+        "IP20",
+        "Zwei ineinanderliegende Quadrate",
+        "PE"
+      ],
+      "answer": "Zwei ineinanderliegende Quadrate",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "6-0",
+      "field": 6,
+      "title": "Besichtigen, Erproben, Messen",
+      "core": "Besichtigen erfasst erkennbare Mängel. Erproben weist eine Funktion nach. Messen liefert eine Zahl zur Bewertung eines Schutzziels.",
+      "why": "Bei einer Erstprüfung gehören die jeweils erforderlichen Prüfungen zur errichteten Anlage. Eine Wiederholungsprüfung beurteilt ihren späteren Zustand.",
+      "example": "Eine Leuchte funktioniert, doch der Schutzleiter ist unterbrochen. Die Funktionsprobe fällt positiv aus. Der Schutz ist damit noch nicht nachgewiesen.",
+      "trap": "Ein Prüfbericht braucht eine identifizierbare Zuordnung, Verfahren, relevante Messwerte, Bewertung und Verantwortlichkeit.",
+      "question": "Was kann eine Funktionsprobe allein nicht belegen?",
+      "choices": [
+        "Reaktion auf ein Schaltsignal",
+        "Schaltzustand der Leuchte",
+        "Wirksamkeit aller Schutzmaßnahmen"
+      ],
+      "answer": "Wirksamkeit aller Schutzmaßnahmen",
+      "model": "loop",
+      "formula": ""
+    },
+    {
+      "id": "6-1",
+      "field": 6,
+      "title": "Messabweichung und Auflösung",
+      "core": "Ein Gerät mit vielen angezeigten Stellen kann feine Unterschiede darstellen. Wie nahe es am Referenzwert liegt, beschreibt eine andere Eigenschaft.",
+      "why": "Ziehe den Referenzwert vom Anzeigewert ab. Für die relative Abweichung teilst du durch den von null verschiedenen Referenzwert.",
+      "example": "Ein Gerät zeigt 10,2 V bei 10,0 V Referenz. Die Abweichung ist +0,2 V, relativ also +2 %.",
+      "trap": "Eine zusätzliche Nachkommastelle macht die Messung nicht automatisch genauer. Herstellerangaben können Prozentanteile und Ziffernschritte kombinieren.",
+      "question": "Bei 50 V Referenz werden 49 V angezeigt. Wie groß ist die relative Abweichung?",
+      "choices": [
+        "+2 %",
+        "−2 %",
+        "−1 %"
+      ],
+      "answer": "−2 %",
+      "model": "meter",
+      "formula": "δ = (Anzeige − Referenz) / Referenz"
+    },
+    {
+      "id": "6-2",
+      "field": 6,
+      "title": "Sensoren und 4–20 mA",
+      "core": "Ein Messumformer bildet eine physikalische Größe auf einen Strom ab. Der untere Messwert liegt bei 4 mA, der obere bei 20 mA.",
+      "why": "Ziehe 4 mA ab und teile durch die Spanne von 16 mA. Multipliziere dann mit der Messspanne und addiere deren Untergrenze.",
+      "example": "Ein Temperatursensor misst −20 bis 80 °C. Bei 12 mA ist die Spanne zur Hälfte durchlaufen. −20 + 0,5 · 100 = 30 °C.",
+      "trap": "0 mA kann eine Störung wie einen Drahtbruch anzeigen. Das ist bei diesem Signal nicht der Messbereichsanfang.",
+      "question": "Welchem Wert entsprechen 8 mA bei 0 bis 200 bar?",
+      "choices": [
+        "50 bar",
+        "80 bar",
+        "100 bar"
+      ],
+      "answer": "50 bar",
+      "model": "sensor",
+      "formula": "x = xmin + (I − 4) · Δx / 16"
+    },
+    {
+      "id": "6-3",
+      "field": 6,
+      "title": "Systematisch Fehler finden",
+      "core": "Trenne Beobachtung, vermutete Ursache und Beleg. Eine gute Prüffrage schließt möglichst viele Ursachen auf einmal aus.",
+      "why": "Teile die Wirkungskette in Sensor, Eingang, Programm, Ausgang und Aktor. Vergleiche an den Schnittstellen erwartete und dokumentierte Zustände.",
+      "example": "Im Simulator folgt das Eingangssignal dem Sensor, der Ausgang bleibt aus. Eine gesperrte Freigabe erklärt beide Befunde.",
+      "trap": "Ein angezeigtes Ausgangsbit bestätigt den Programmbefehl. Es belegt keine mechanische Bewegung.",
+      "question": "Was trennt einen Logikfehler von einem Problem nach dem Ausgang?",
+      "choices": [
+        "Preis des Aktors",
+        "Farbe des Gehäuses",
+        "Vergleich von Ausgangsbefehl und Rückmeldung"
+      ],
+      "answer": "Vergleich von Ausgangsbefehl und Rückmeldung",
+      "model": "logic",
+      "formula": ""
+    },
+    {
+      "id": "6-4",
+      "field": 6,
+      "title": "Schutzleiter und Isolation",
+      "core": "Die Niederohmmessung fragt, ob ein vorgesehener Schutzpfad durchgängig ist. Die Isolationsmessung sucht unerwünschte leitfähige Wege.",
+      "why": "Der erste Nachweis erwartet einen kleinen, zur Länge und zum Querschnitt passenden Widerstand. Beim zweiten ist ein hoher Widerstand erwünscht.",
+      "example": "Ein Prüfprotokoll nennt 0,18 Ω am Schutzleiter und 180 MΩ an der Isolation. Der Größenunterschied passt zu den verschiedenen Prüfzielen.",
+      "trap": "Einheiten und Prüfverfahren vor der Bewertung prüfen. Empfindliche Elektronik und gespeicherte Energie erfordern ein fachgerecht festgelegtes Verfahren.",
+      "question": "Welcher Messwert wird typischerweise in MΩ dokumentiert?",
+      "choices": [
+        "Schutzleiterdurchgang",
+        "Isolationswiderstand",
+        "Betriebsstrom"
+      ],
+      "answer": "Isolationswiderstand",
+      "model": "line",
+      "formula": ""
+    },
+    {
+      "id": "7-0",
+      "field": 7,
+      "title": "Prozessabbild und Zyklus",
+      "core": "Eine SPS verarbeitet im typischen zyklischen Modell ein Abbild der Eingänge, arbeitet das Programm ab und überträgt die berechneten Ausgänge.",
+      "why": "Ändert sich ein Signal nach dem Einlesen, sieht das normale Programm es erst beim nächsten Einlesen. Direkter Peripheriezugriff und Ereignisaufgaben sind Sonderfälle.",
+      "example": "Ein 2-ms-Impuls liegt vollständig zwischen zwei Abtastungen mit 10 ms Abstand. Er kann unbemerkt bleiben.",
+      "trap": "Eine Flankenerkennung im normalen Zyklus kann einen nie eingelesenen Impuls nicht wiederherstellen.",
+      "question": "Warum kann ein kurzer Impuls fehlen?",
+      "choices": [
+        "Er lag zwischen Abtastungen",
+        "Das Ausgangsbit war 0",
+        "Ein Schließer erzeugt keine Flanken"
+      ],
+      "answer": "Er lag zwischen Abtastungen",
+      "model": "logic",
+      "formula": ""
+    },
+    {
+      "id": "7-1",
+      "field": 7,
+      "title": "Flanken und Speicher",
+      "core": "Eine positive Flanke liegt vor, wenn das Signal jetzt 1 und der vorherige gespeicherte Zustand 0 ist.",
+      "why": "Vergleiche vor dem Aktualisieren des alten Werts. Ein Speicher hält den gesetzten Zustand über das Signalende hinaus. Bei gleichzeitigem Setzen und Rücksetzen entscheidet die Priorität.",
+      "example": "Für die Folge 0, 1, 1, 0, 1 liefert die positive Flanke 0, 1, 0, 0, 1. Ein Zähler erhält genau zwei Impulse.",
+      "trap": "Ein dauerhaftes High-Signal ohne Flankenauswertung würde bei zyklischem Hochzählen mehrfach gezählt.",
+      "question": "Wie viele positive Flanken enthält 0, 1, 1, 0, 1, 1?",
+      "choices": [
+        "4",
+        "1",
+        "2"
+      ],
+      "answer": "2",
+      "model": "logic",
+      "formula": ""
+    },
+    {
+      "id": "7-2",
+      "field": 7,
+      "title": "Zeitglieder TON und TOF",
+      "core": "Ein TON verzögert das Einschalten. Nur wenn IN für die Vorgabezeit wahr bleibt, wird Q wahr. Ein TOF verzögert das Ausschalten.",
+      "why": "Beim nicht speichernden TON setzt ein vorzeitiges Abfallen von IN die verstrichene Zeit zurück. Beim TOF setzt ein erneutes Einschalten die Ausschaltverzögerung zurück.",
+      "example": "TON mit 5 s Vorgabe. Ein erster Impuls dauert 3 s, dann fällt IN ab. Ein zweiter Impuls von 4 s erreicht ebenfalls die Vorgabe nicht.",
+      "trap": "Zwei getrennte Impulse addieren sich beim gewöhnlichen TON nicht. In einer SPS kommt die Auflösung des Zyklus hinzu.",
+      "question": "Welches Zeitglied erzeugt einen Lüfternachlauf?",
+      "choices": [
+        "TON",
+        "TOF",
+        "UND"
+      ],
+      "answer": "TOF",
+      "model": "timer",
+      "formula": ""
+    },
+    {
+      "id": "7-3",
+      "field": 7,
+      "title": "Füllstandsregelung mit Hysterese",
+      "core": "Ein Zweipunktregler schaltet an zwei Grenzen. Eine Füllpumpe startet unten und stoppt oben. Dazwischen gilt der bisherige Zustand.",
+      "why": "Die Hysterese verhindert ständiges Schalten bei kleinen Schwankungen. Sie braucht einen Speicher oder eine gleichwertige Rückkopplung.",
+      "example": "Bei 25 % startet die Pumpe, bei 75 % stoppt sie. Auf dem Weg nach oben ist sie bei 50 % an, auf dem Weg nach unten aus.",
+      "trap": "Bei widersprüchlichen Sensoren ist ein eigener Fehlerzustand nötig. Die Übung bildet keinen realen Überfüllschutz ab.",
+      "question": "Was entscheidet zwischen beiden Grenzen über die Pumpe?",
+      "choices": [
+        "Der gespeicherte Zustand",
+        "Nur die obere Grenze",
+        "Immer die aktuelle Uhrzeit"
+      ],
+      "answer": "Der gespeicherte Zustand",
+      "model": "tank",
+      "formula": ""
+    },
+    {
+      "id": "7-4",
+      "field": 7,
+      "title": "Ablaufkette und Verriegelung",
+      "core": "In einer Ablaufkette ist ein Schritt aktiv, bis seine Weiterschaltbedingung erfüllt ist. Eine Verriegelung schließt unzulässige Kombinationen aus.",
+      "why": "Definiere für jeden Schritt Aktion, Rückmeldung und Fehlerreaktion. Bei Zeitüberschreitung muss ein definierter Zustand erreicht werden.",
+      "example": "Eine Anlage soll erst nach bestätigtem Schließen eines Ventils füllen. Der Schließbefehl allein belegt die Endlage noch nicht.",
+      "trap": "Eine logische gegenseitige Sperre ersetzt keine erforderliche, bewertete Sicherheitstechnik.",
+      "question": "Wodurch wird ein Schritt sinnvoll abgeschlossen?",
+      "choices": [
+        "Allein durch den Befehl",
+        "Durch jede neue Eingabe",
+        "Durch die geforderte Rückmeldung"
+      ],
+      "answer": "Durch die geforderte Rückmeldung",
+      "model": "logic",
+      "formula": ""
+    },
+    {
+      "id": "8-0",
+      "field": 8,
+      "title": "Asynchronmotor und Schlupf",
+      "core": "Drei räumlich versetzte Statorwicklungen erzeugen mit Drehstrom ein Drehfeld. Die Relativbewegung induziert in den kurzgeschlossenen Rotorstäben Spannungen.",
+      "why": "Rotorströme und Magnetfeld erzeugen Drehmoment. Würde der Käfig exakt mit dem Feld laufen, gäbe es im idealen stationären Betrieb keine Induktion und kein antreibendes Moment.",
+      "example": "Vier Pole bedeuten zwei Polpaare. Bei 50 Hz läuft das Feld mit 1.500 min⁻¹. Der Rotor erreicht 1.440 min⁻¹. Die Differenz 60 geteilt durch 1.500 ergibt 4 % Schlupf.",
+      "trap": "Vergleiche den Messwert auch mit dem Typenschild. 1.440 min⁻¹ können die normale Nenndrehzahl sein. Der Abstand zur Felddrehzahl allein beweist keinen Defekt.",
+      "question": "Feld 1.500 min⁻¹, Rotor 1.425 min⁻¹. Wie groß ist der Schlupf?",
+      "choices": [
+        "7,5 %",
+        "5 %",
+        "95 %"
+      ],
+      "answer": "5 %",
+      "model": "motor",
+      "formula": "s = (nₛ − n) / nₛ"
+    },
+    {
+      "id": "8-1",
+      "field": 8,
+      "title": "Synchronmotor und Drehfeld",
+      "core": "Beim Synchronmotor folgt ein Rotorfeld dem Drehfeld im stationären Betrieb mit gleicher Drehzahl. Die mechanische Drehzahl sinkt mit steigender Polpaarzahl.",
+      "why": "Ein Polpaar benötigt eine elektrische Periode pro mechanischer Umdrehung. Zwei Polpaare benötigen zwei Perioden. Unter Last kann sich der Lastwinkel ändern.",
+      "example": "Ein sechspoliger Motor hat p = 3. Bei 50 Hz ergeben sich 60 · 50 / 3 = 1.000 min⁻¹. Bei 40 Hz sind es 800 min⁻¹.",
+      "trap": "Polzahl und Polpaarzahl sind verschieden. Bei Überlast kann der Synchronlauf verloren gehen.",
+      "question": "Welche synchrone Drehzahl ergibt sich bei 50 Hz und acht Polen?",
+      "choices": [
+        "750 min⁻¹",
+        "375 min⁻¹",
+        "1.500 min⁻¹"
+      ],
+      "answer": "750 min⁻¹",
+      "model": "motor",
+      "formula": "nₛ = 60 · f / p"
+    },
+    {
+      "id": "8-2",
+      "field": 8,
+      "title": "Typenschild und Wirkungsgrad",
+      "core": "Die kW-Angabe eines üblichen Motors beschreibt seine mechanische Nennleistung an der Welle. Die elektrische Aufnahme ist wegen der Verluste größer.",
+      "why": "Der Wirkungsgrad η ist P₂ / P₁. Für den Leiterstrom brauchst du zunächst P₁ und bei symmetrischem sinusförmigem Drehstrom zusätzlich U und cos φ.",
+      "example": "P₂ = 4 kW und η = 0,8 ergeben 5 kW Aufnahme. Mit 400 V und cos φ = 0,85 folgen 5.000 / (√3 · 400 · 0,85) ≈ 8,49 A.",
+      "trap": "Wirkungsgrad und Leistungsfaktor haben unterschiedliche Bedeutungen. Nur η verbindet aufgenommene und abgegebene Wirkleistung.",
+      "question": "Wie viel elektrische Wirkleistung benötigt ein 9-kW-Motor bei η = 90 %?",
+      "choices": [
+        "8,1 kW",
+        "9,9 kW",
+        "10 kW"
+      ],
+      "answer": "10 kW",
+      "model": "eff",
+      "formula": "P₁ = P₂ / η"
+    },
+    {
+      "id": "8-3",
+      "field": 8,
+      "title": "Drehmoment aus der Wellenleistung",
+      "core": "Drehmoment beschreibt die Drehwirkung einer Kraft. Die mechanische Leistung ist Drehmoment mal Winkelgeschwindigkeit.",
+      "why": "Setze ω = 2πn / 60 ein, wenn n in Umdrehungen pro Minute steht. Für Leistung in kW kommt der Faktor 1.000 hinzu. So entsteht der Näherungsfaktor 9.550.",
+      "example": "Bei 4 kW und 1.440 min⁻¹ ergibt sich M ≈ 9.550 · 4 / 1.440 = 26,53 Nm.",
+      "trap": "Benutze die mechanische Wellenleistung und tatsächliche Rotordrehzahl. Die Formel mit Division durch n gilt nicht im Stillstand.",
+      "question": "Wie ändert sich M bei gleicher Leistung und halber Drehzahl?",
+      "choices": [
+        "Es halbiert sich",
+        "Es verdoppelt sich",
+        "Es bleibt gleich"
+      ],
+      "answer": "Es verdoppelt sich",
+      "model": "eff",
+      "formula": "M ≈ 9.550 · P₂(kW) / n"
+    },
+    {
+      "id": "8-4",
+      "field": 8,
+      "title": "Stern und Dreieck",
+      "core": "Im Stern liegt jede Wicklung zwischen Außenleiter und Sternpunkt. Im Dreieck liegt jede zwischen zwei Außenleitern.",
+      "why": "Im symmetrischen Stern bekommt die Wicklung ULL / √3. Im Dreieck erhält sie ULL. Entscheidend ist die zulässige Spannung einer einzelnen Wicklung.",
+      "example": "Die Angabe Δ/Y 230/400 V bedeutet rund 230 V je Wicklung im Nennbetrieb. Bei 400 V Leiterspannung erreicht der Stern diesen Wert.",
+      "trap": "Für einen herkömmlichen Stern-Dreieck-Anlauf am 400-V-Netz muss der Motor für 400 V in Dreieck ausgelegt sein. Ein 230/400-V-Motor erfüllt das nicht.",
+      "question": "Welche Wicklungsspannung liegt im symmetrischen Stern bei 400 V an?",
+      "choices": [
+        "Etwa 231 V",
+        "400 V",
+        "Etwa 693 V"
+      ],
+      "answer": "Etwa 231 V",
+      "model": "star",
+      "formula": "UY = ULL / √3     UΔ = ULL"
+    },
+    {
+      "id": "8-5",
+      "field": 8,
+      "title": "Anlauf, Betriebsart und Wärme",
+      "core": "Beim Sternanlauf eines dafür geeigneten Motors sinken im vereinfachten Vergleich mit direktem Dreieckanlauf sowohl Leiteranlaufstrom als auch Anlaufmoment auf etwa ein Drittel.",
+      "why": "Das Moment hängt näherungsweise quadratisch von der Wicklungsspannung ab. Das geringere Anlaufmoment muss die Last noch beschleunigen können.",
+      "example": "Eine Last verlangt beim Start 60 Nm. Liefert der Motor im direkten Dreieckanlauf 120 Nm, bleiben im Stern näherungsweise 40 Nm. Das reicht nicht.",
+      "trap": "S1 bezeichnet Dauerbetrieb, S2 Kurzzeitbetrieb mit anschließender Abkühlung und S3 periodischen Aussetzbetrieb mit vernachlässigbarem Anlaufeinfluss.",
+      "question": "Was bleibt von 90 Nm beim idealisierten Sternanlauf?",
+      "choices": [
+        "52 Nm",
+        "90 Nm",
+        "30 Nm"
+      ],
+      "answer": "30 Nm",
+      "model": "star",
+      "formula": ""
+    },
+    {
+      "id": "8-6",
+      "field": 8,
+      "title": "Frequenzumrichter und EMV",
+      "core": "Ein typischer Frequenzumrichter richtet Netzspannung gleich, puffert Energie im Zwischenkreis und erzeugt per Wechselrichter eine variable Ausgangsfrequenz.",
+      "why": "Unterhalb der Grundfrequenz hält ein einfaches U/f-Verfahren das Verhältnis ungefähr konstant. Oberhalb der Spannungsgrenze sinkt der Fluss, das nutzbare Moment nimmt ab.",
+      "example": "Bei zwei Polpaaren sinkt die Felddrehzahl von 1.500 auf 900 min⁻¹, wenn die Frequenz von 50 auf 30 Hz sinkt.",
+      "trap": "Die reale Drehzahl hängt auch vom Schlupf ab. Schnelle Schaltflanken beeinflussen EMV und Isolation. Der Zwischenkreis kann nach dem Abschalten geladen bleiben.",
+      "question": "Welche Größe ändert die Drehfelddrehzahl bei fester Polzahl direkt?",
+      "choices": [
+        "Schutzart",
+        "Ausgangsfrequenz",
+        "Wellenlänge des Gehäuses"
+      ],
+      "answer": "Ausgangsfrequenz",
+      "model": "motor",
+      "formula": ""
+    },
+    {
+      "id": "9-0",
+      "field": 9,
+      "title": "KNX und Gruppenadressen",
+      "core": "Die physikalische Adresse identifiziert ein Gerät. Eine Gruppenadresse verbindet Kommunikationsobjekte über eine gemeinsame Funktion.",
+      "why": "Ein Sensor sendet einen Wert an eine Gruppenadresse. Passend verknüpfte Aktoren interpretieren ihn über den Datenpunkttyp. Ein Statusobjekt kann die Rückmeldung getrennt senden.",
+      "example": "Der Taster sendet auf 1/2/3 einen Schaltwert. Zwei Aktorkanäle hören darauf. Beide reagieren. Eine eigene Rückmeldung je Kanal macht Abweichungen sichtbar.",
+      "trap": "Ein gesendetes Telegramm beweist noch keine Reaktion der Last. Prüfe Zuordnung, Datenpunkttyp, Flags und Rückmeldung getrennt.",
+      "question": "Welche Adresse beschreibt die gemeinsame Lichtfunktion?",
+      "choices": [
+        "Physikalische Adresse",
+        "MAC-Adresse",
+        "Gruppenadresse"
+      ],
+      "answer": "Gruppenadresse",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "9-1",
+      "field": 9,
+      "title": "DALI und Lichtszenen",
+      "core": "DALI überträgt digitale Beleuchtungsbefehle. Kurzadressen identifizieren einzelne Betriebsgeräte, Gruppen fassen sie zusammen.",
+      "why": "Eine Szene hinterlegt Zielwerte in den Geräten. Ein gemeinsamer Abruf kann deshalb verschiedene Leuchten auf unterschiedliche Helligkeiten setzen.",
+      "example": "Im Präsentationsmodus soll die Tafel auf 10 % und der Tischbereich auf 60 % stehen. Ein Szenenaufruf aktiviert beide gespeicherten Werte.",
+      "trap": "Eine Dimmvorgabe von 50 % bedeutet nicht zwangsläufig halbe Beleuchtungsstärke an jedem Arbeitsplatz.",
+      "question": "Was ruft mehrere vorab gespeicherte Lichtwerte ab?",
+      "choices": [
+        "Ein neuer IP-Lease",
+        "Szene",
+        "Ein Leitungsschutzschalter"
+      ],
+      "answer": "Szene",
+      "model": "light",
+      "formula": ""
+    },
+    {
+      "id": "9-2",
+      "field": 9,
+      "title": "Antennentechnik und Pegel",
+      "core": "Ein Pegel in dBµV ist logarithmisch auf 1 µV bezogen. Verstärkung und Dämpfung in dB lassen sich deshalb addieren oder subtrahieren.",
+      "why": "Bei gleicher Impedanz entsprechen etwa 6 dB mehr der doppelten Spannung. Ein passiver Verteiler bringt neben der Aufteilung weitere Verluste mit.",
+      "example": "Am Eingang liegen 78 dBµV. Die Leitung dämpft 5 dB, der Verteiler 8 dB und die Dose 3 dB. Am Ausgang bleiben 62 dBµV.",
+      "trap": "Ein ausreichender Pegel garantiert keine gute Signalqualität. Beachte Frequenz, Störungen und Qualitätsmesswerte.",
+      "question": "Eingang 70 dBµV, Gewinn 12 dB und Verlust 9 dB. Was bleibt?",
+      "choices": [
+        "73 dBµV",
+        "49 dBµV",
+        "91 dBµV"
+      ],
+      "answer": "73 dBµV",
+      "model": "level",
+      "formula": "Lout = Lin + G − D"
+    },
+    {
+      "id": "9-3",
+      "field": 9,
+      "title": "Ruf- und Meldesysteme",
+      "core": "Ein Rufsystem verbindet Auslösung, eindeutige Ortszuordnung, Anzeige und Bearbeitung. Für Telefonie kommen Signalisierung und Medienübertragung hinzu.",
+      "why": "Bei einem IP-Telefon kann der Gesprächsaufbau erfolgreich sein, während der Audioweg gestört ist. Beide Funktionen brauchen eigene Abnahmekriterien.",
+      "example": "Bei der Abnahme einer Sprechstelle dokumentierst du Rufziel, Rufannahme, Verständlichkeit in beiden Richtungen und Rückkehr in Bereitschaft.",
+      "trap": "Ein Testanruf belegt keine vollständige Abnahme eines sicherheitsrelevanten Meldesystems. Projektvorgaben und Fachplanung sind maßgeblich.",
+      "question": "Was fehlt, wenn nur das Klingeln geprüft wurde?",
+      "choices": [
+        "Nachweis eines Rufsignals",
+        "Eine neue Netzmaske",
+        "Nachweis der Sprachübertragung"
+      ],
+      "answer": "Nachweis der Sprachübertragung",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "10-0",
+      "field": 10,
+      "title": "Lichtstrom und Beleuchtungsstärke",
+      "core": "Lichtstrom Φ in Lumen beschreibt die abgegebene Lichtleistung nach Hellempfindlichkeit gewichtet. Lux beschreibt den ankommenden Lichtstrom je Fläche.",
+      "why": "Für einen überschlägigen Mittelwert multiplizierst du den gesamten Lichtstrom mit Nutzungsgrad und Wartungsfaktor. Dann teilst du durch die Fläche.",
+      "example": "Sechs Leuchten zu 3.000 lm, Nutzungsgrad 0,6 und Wartungsfaktor 0,8 auf 24 m² ergeben 360 lx im Mittel.",
+      "trap": "Der Mittelwert verrät nichts über Blendung oder dunkle Ecken. Prüfe auch Gleichmäßigkeit und Anforderungen der Sehaufgabe.",
+      "question": "Wie viel ergeben 6.000 lm gleichmäßig auf 20 m² ohne Verluste?",
+      "choices": [
+        "300 lx",
+        "120 lx",
+        "3.000 lx"
+      ],
+      "answer": "300 lx",
+      "model": "light",
+      "formula": "Em ≈ n · Φ · η · MF / A"
+    },
+    {
+      "id": "10-1",
+      "field": 10,
+      "title": "Warmwasser und Heizzeit",
+      "core": "Zum Erwärmen einer Wassermasse ist Energie proportional zur Temperaturerhöhung nötig. Für Wasser genügen näherungsweise 1,163 Wh je Kilogramm und Kelvin.",
+      "why": "Teile die Wärmemenge durch die wirksame Heizleistung. Verluste und eine begrenzte Wärmeübertragung verlängern die Zeit.",
+      "example": "50 Liter Wasser von 15 auf 55 °C ergeben etwa 50 · 40 · 1,163 = 2.326 Wh. Bei 2 kW sind das ideal rund 70 Minuten.",
+      "trap": "Liter pro Minute beschreiben Durchfluss. Bei größerem Durchfluss sinkt bei fester Leistung die erreichbare Temperaturerhöhung.",
+      "question": "Was geschieht mit der idealen Heizzeit bei doppelter Wassermasse und gleicher Leistung und Temperaturdifferenz?",
+      "choices": [
+        "Sie halbiert sich",
+        "Sie bleibt gleich",
+        "Sie verdoppelt sich"
+      ],
+      "answer": "Sie verdoppelt sich",
+      "model": "heat",
+      "formula": "Q = m · c · ΔT"
+    },
+    {
+      "id": "10-2",
+      "field": 10,
+      "title": "Wärmepumpe und Jahresarbeitszahl",
+      "core": "Die Wärmepumpe nimmt Umweltwärme auf und hebt mit elektrischer Arbeit deren Temperaturniveau an. Verdampfer, Verdichter, Verflüssiger und Expansionsventil bilden den Kreis.",
+      "why": "Ein größerer Temperaturhub erhöht meist den Aufwand. Der COP bezieht sich auf einen Betriebspunkt, die JAZ auf die Energiesummen eines Jahres.",
+      "example": "Ein Wärmemengenzähler zeigt 12.000 kWh, der zugehörige Stromzähler 3.000 kWh. Die Jahresarbeitszahl ist 4. Rund 9.000 kWh stammen in dieser Bilanz aus der Umgebung.",
+      "trap": "Vergleiche nur identische Bilanzgrenzen. Einbezogene Pumpen oder ein Heizstab verändern das Ergebnis.",
+      "question": "9.000 kWh Wärme und 3.000 kWh Strom ergeben welche JAZ?",
+      "choices": [
+        "6",
+        "3",
+        "0,33"
+      ],
+      "answer": "3",
+      "model": "",
+      "formula": "JAZ = QJahr / Wel,Jahr"
+    },
+    {
+      "id": "10-3",
+      "field": 10,
+      "title": "Lüftung und Luftwechsel",
+      "core": "Die Luftwechselrate beschreibt, wie oft das Raumluftvolumen rechnerisch pro Stunde ersetzt wird.",
+      "why": "Teile den Volumenstrom durch das Raumvolumen. Wärmerückgewinnung kann Energie aus der Abluft übertragen. Filterzustand und Druckverluste beeinflussen den Betrieb.",
+      "example": "Ein Raum mit 5 m Länge, 4 m Breite und 2,5 m Höhe umfasst 50 m³. 100 m³/h entsprechen zwei Luftwechseln pro Stunde.",
+      "trap": "Der rechnerische Luftwechsel bedeutet wegen der Durchmischung keinen vollständigen Austausch aller Luftteilchen.",
+      "question": "Welche Rate ergeben 180 m³/h in einem 60-m³-Raum?",
+      "choices": [
+        "3 pro Stunde",
+        "0,33 pro Stunde",
+        "120 pro Stunde"
+      ],
+      "answer": "3 pro Stunde",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "10-4",
+      "field": 10,
+      "title": "Blitz- und Überspannungsschutz",
+      "core": "Äußerer Blitzschutz fängt Blitzströme auf, leitet sie ab und verteilt sie über die Erdungsanlage. Innerer Schutz begrenzt gefährliche Potentialunterschiede.",
+      "why": "Potentialausgleich und koordinierte Überspannungsschutzgeräte ergänzen sich. Typ 1 ist für Blitzteilströme vorgesehen, Typ 2 für Überspannungsimpulse und Typ 3 für gerätenahen Feinschutz.",
+      "example": "Bei einer Anlage mit Energie- und Datenleitungen muss die Planung alle leitungsgebundenen Eintrittswege berücksichtigen. Ein einzelner Geräteschutz deckt das nicht ab.",
+      "trap": "Auswahl und Einbau hängen unter anderem von Risiko, Netzform, Schutzkonzept und Herstellerangaben ab.",
+      "question": "Welcher Aufgabenbereich gehört zum äußeren Blitzschutz?",
+      "choices": [
+        "Feinregelung der Spannung",
+        "Überlastschutz eines Endstromkreises",
+        "Fangen und Ableiten"
+      ],
+      "answer": "Fangen und Ableiten",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "11-0",
+      "field": 11,
+      "title": "Transformator und Schaltgruppe",
+      "core": "Eine veränderliche magnetische Flussverkettung induziert Spannung in der Sekundärwicklung. Im idealen Trafo entspricht das Spannungsverhältnis dem Windungsverhältnis.",
+      "why": "Bei gleicher übertragener Leistung verhalten sich die Ströme umgekehrt. Bei Drehstromtrafos beschreiben Buchstaben die Schaltung und die Uhrzahl die Phasenverschiebung in 30°-Schritten.",
+      "example": "1.000 Windungen zu 100 ergeben 10 zu 1. Bei 230 V liegen ideal 23 V sekundär an. Bei 2 A Last fließen primär ideal 0,2 A.",
+      "trap": "Die Übersetzung erzeugt keine zusätzliche Energie. Reale Transformatoren haben Kupfer- und Eisenverluste.",
+      "question": "Was ergeben 600 zu 200 Windungen bei 120 V primär ideal?",
+      "choices": [
+        "360 V",
+        "40 V",
+        "60 V"
+      ],
+      "answer": "40 V",
+      "model": "trafo",
+      "formula": "U₁ / U₂ ≈ N₁ / N₂"
+    },
+    {
+      "id": "11-1",
+      "field": 11,
+      "title": "Photovoltaik und MPP",
+      "core": "Eine Solarzelle hat eine vom Licht und von der Temperatur abhängige Kennlinie. Der MPP ist der Arbeitspunkt maximaler Leistung U · I.",
+      "why": "In Reihe addieren sich Modulspannungen, parallel die Ströme. Bei Kälte kann die Leerlaufspannung steigen. Das ist bei der Beurteilung der Wechselrichtergrenzen wesentlich.",
+      "example": "Ein Modul hat bei 25 °C 40 V Leerlaufspannung und −0,3 % je Kelvin. Bei −5 °C ergibt das näherungsweise +9 %, also 43,6 V.",
+      "trap": "kWp ist eine Nennleistung unter Prüfbedingungen. kWh bezeichnet Energie. PV-Module können bei Licht auch bei abgeschaltetem Wechselrichter Spannung liefern.",
+      "question": "Welcher Wert ist beim MPP am größten?",
+      "choices": [
+        "Produkt aus Strom und Spannung",
+        "Leerlaufspannung allein",
+        "Kurzschlussstrom allein"
+      ],
+      "answer": "Produkt aus Strom und Spannung",
+      "model": "solar",
+      "formula": ""
+    },
+    {
+      "id": "11-2",
+      "field": 11,
+      "title": "Eigenverbrauch und Autarkie",
+      "core": "Der Eigenverbrauchsanteil vergleicht selbst genutzten Solarstrom mit der Erzeugung. Der Autarkiegrad vergleicht ihn mit dem Verbrauch.",
+      "why": "Erzeugung und Verbrauch treffen oft zeitlich versetzt aufeinander. Ermittle zuerst den tatsächlich vor Ort genutzten Anteil. Ein Speicher verschiebt Energie und erzeugt Verluste.",
+      "example": "5.000 kWh Erzeugung, 4.000 kWh Bedarf und 2.000 kWh direkt genutzt ergeben 40 % Eigenverbrauch und 50 % Autarkie.",
+      "trap": "Eine positive Jahresbilanz verhindert keinen Netzbezug in der Nacht.",
+      "question": "3.000 kWh selbst genutzt bei 6.000 kWh Erzeugung und 4.000 kWh Bedarf. Wie hoch ist die Autarkie?",
+      "choices": [
+        "50 %",
+        "150 %",
+        "75 %"
+      ],
+      "answer": "75 %",
+      "model": "solar",
+      "formula": "Autarkie = Eigennutzung / Bedarf"
+    },
+    {
+      "id": "11-3",
+      "field": 11,
+      "title": "Batteriespeicher und USV",
+      "core": "Energieinhalt in kWh begrenzt die Laufzeit. Ausgangsleistung in kW begrenzt, welche Lasten gleichzeitig betrieben werden können.",
+      "why": "Berücksichtige nutzbares Ladefenster, Wirkungsgrad und Umwandlungsverluste. Eine USV schützt definierte Verbraucher bei Versorgungsausfall.",
+      "example": "10 kWh Nennenergie mit 80 % nutzbarem Fenster und 90 % Entladewirkungsgrad liefern rechnerisch 7,2 kWh. Bei 1,8 kW sind das 4 h.",
+      "trap": "Ein netzgekoppelter Speicher kann nur mit dafür ausgelegter Ersatzstromfunktion bei Netzausfall weiter versorgen.",
+      "question": "6 kWh nutzbar und konstante 2 kW Last. Wie lang reicht das ideal?",
+      "choices": [
+        "12 h",
+        "3 h",
+        "0,33 h"
+      ],
+      "answer": "3 h",
+      "model": "battery",
+      "formula": "t = Enutz / P"
+    },
+    {
+      "id": "11-4",
+      "field": 11,
+      "title": "Ladepunkte und Lastmanagement",
+      "core": "Beim AC-Laden wandelt das Ladegerät im Fahrzeug Wechselstrom in Gleichstrom um. Die Ladeeinrichtung gibt die zulässige Entnahme vor.",
+      "why": "Dynamisches Lastmanagement ermittelt aus der verfügbaren Anschlussleistung und anderen Lasten die verbleibende Leistung. Phasengrenzen sind zusätzlich zu beachten.",
+      "example": "Eine vereinfachte Anlage hat 30 kW Budget und nutzt 18 kW im Gebäude. Zwei gleich priorisierte Ladepunkte können zusammen höchstens 12 kW erhalten.",
+      "trap": "Die maximale Angabe an der Wallbox ist keine garantierte Ladegeschwindigkeit. Fahrzeug, Netzvorgaben und Lastverteilung begrenzen sie.",
+      "question": "Wie viel bleibt je Ladepunkt bei gleicher Aufteilung von 12 kW auf zwei Fahrzeuge?",
+      "choices": [
+        "6 kW",
+        "12 kW",
+        "24 kW"
+      ],
+      "answer": "6 kW",
+      "model": "charge",
+      "formula": ""
+    },
+    {
+      "id": "11-5",
+      "field": 11,
+      "title": "Blindleistung kompensieren",
+      "core": "Eine kompensierende Kapazität stellt einen Teil der induktiven Blindleistung lokal bereit. Die Leitung muss dadurch weniger Blindstrom führen.",
+      "why": "Bei konstanter Wirkleistung sinken S und der Leiterstrom, wenn cos φ steigt. Die mechanische Nutzleistung ändert sich dadurch nicht automatisch.",
+      "example": "Eine Last benötigt 4 kW und 3 kvar, also 5 kVA. Nach einer Teilkompensation auf 1 kvar bleiben √(16 + 1) ≈ 4,12 kVA.",
+      "trap": "Oberschwingungen, Resonanz und schwankende Lasten sind bei einer realen Auslegung zu berücksichtigen.",
+      "question": "Was sinkt bei geeigneter Kompensation bei gleichem P und U?",
+      "choices": [
+        "Wirkleistung der Last zwingend",
+        "Netzfrequenz",
+        "Leiterstrom"
+      ],
+      "answer": "Leiterstrom",
+      "model": "power",
+      "formula": ""
+    },
+    {
+      "id": "12-0",
+      "field": 12,
+      "title": "Lastenheft und Pflichtenheft",
+      "core": "Das Lastenheft beschreibt Ziele und Anforderungen aus Auftraggebersicht. Das Pflichtenheft beschreibt, wie sie technisch umgesetzt und überprüft werden.",
+      "why": "Formuliere aus jedem Wunsch ein messbares Abnahmekriterium. Ordne dann Betriebsmittel, Schnittstellen und Nachweise zu.",
+      "example": "Aus „hell genug“ wird im Übungsauftrag ein vereinbarter Mittelwert von 500 lx auf der definierten Arbeitsfläche. Ein Messraster macht die Abnahme nachvollziehbar.",
+      "trap": "Ein Produktname allein erklärt weder das Ziel noch das Prüfverfahren.",
+      "question": "Wo beschreibst du die technische Umsetzung eines Kundenwunschs?",
+      "choices": [
+        "Lastenheft allein",
+        "Lieferschein",
+        "Pflichtenheft"
+      ],
+      "answer": "Pflichtenheft",
+      "model": "light",
+      "formula": ""
+    },
+    {
+      "id": "12-1",
+      "field": 12,
+      "title": "Leistungsbilanz und Gleichzeitigkeit",
+      "core": "Die Anschlussleistung summiert die Nennleistungen. Die erwartete Spitzenlast berücksichtigt die gleichzeitige Nutzung.",
+      "why": "Ein aus dem Nutzungsprofil begründeter Gleichzeitigkeitsfaktor reduziert die Summe für die betrachtete Gruppe. Dauerlasten und Sonderfälle sind separat zu prüfen.",
+      "example": "Vier Verbraucher zu 3 kW ergeben 12 kW. Mit vorgegebenem g = 0,75 rechnest du für diese Gruppe mit 9 kW.",
+      "trap": "Gleichzeitigkeit ist kein pauschaler Rabatt auf jeden Stromkreis. Prüfe, welche Lasten tatsächlich gleichzeitig auftreten können.",
+      "question": "20 kW mit vorgegebenem g = 0,6 ergeben welche Planungsleistung?",
+      "choices": [
+        "20,6 kW",
+        "12 kW",
+        "33,3 kW"
+      ],
+      "answer": "12 kW",
+      "model": "charge",
+      "formula": "Pplan = g · ΣP"
+    },
+    {
+      "id": "12-2",
+      "field": 12,
+      "title": "Angebot und Nachkalkulation",
+      "core": "Material, Arbeitszeit und weitere Kosten ergeben die Kalkulationsbasis. Trenne Einkauf, Zuschläge, Nettoverkauf und Umsatzsteuer.",
+      "why": "Ein Zuschlag bezieht sich auf die Basis, eine Marge auf den Verkaufspreis. Vergleiche nach Abschluss die tatsächlichen mit den geplanten Stunden.",
+      "example": "Material 240 € plus vier Stunden zu 60 € ergeben 480 € netto. Bei im Beispiel 19 % Umsatzsteuer kommen 91,20 € hinzu. Brutto sind es 571,20 €.",
+      "trap": "Umsatzsteuer ist kein Gewinn. Bei einem Bruttobetrag mit 19 % teilst du zur Rückrechnung durch 1,19.",
+      "question": "Wie viel netto stecken bei 19 % in 238 € brutto?",
+      "choices": [
+        "200 €",
+        "192,78 €",
+        "219 €"
+      ],
+      "answer": "200 €",
+      "model": "cost",
+      "formula": "Brutto = Netto · (1 + Steuersatz)"
+    },
+    {
+      "id": "12-3",
+      "field": 12,
+      "title": "Projektablauf und Übergabe",
+      "core": "Teile den Auftrag in Arbeitspakete mit Abhängigkeiten, Verantwortlichen und Terminen. Verfolge Material, Änderungen und Nachweise parallel.",
+      "why": "Wenn zwei Tätigkeiten parallel möglich sind, bestimmt die längere den gemeinsamen Folgetermin. Fehlende Freigaben können den kritischen Weg verschieben.",
+      "example": "Aufmaß dauert einen Tag. Danach laufen Planung mit drei und Beschaffung mit fünf Tagen parallel. Die gemeinsame Montage braucht zwei weitere Tage. Gesamtzeit acht Tage.",
+      "trap": "Übergabe umfasst vereinbarte Funktionen, Prüfnachweise, Einweisung und offene Punkte. Entsorgung und Rückgabe von Material gehören ebenfalls zum Abschluss.",
+      "question": "Wie lange dauern parallele Arbeiten von vier und sieben Tagen bis beide fertig sind?",
+      "choices": [
+        "11 Tage",
+        "3 Tage",
+        "7 Tage"
+      ],
+      "answer": "7 Tage",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "13-0",
+      "field": 13,
+      "title": "BIM und Revision",
+      "core": "BIM verbindet ein Bauwerksmodell mit strukturierten Bauteildaten. Eine eindeutige Kennung verknüpft Objekt, Plan, Dokumentation und Prüfwerte.",
+      "why": "Erfasse vor einer Änderung den tatsächlichen Bestand. Nach Freigabe und Ausführung muss der Revisionsstand die gebaute Lösung abbilden.",
+      "example": "Ein Aktor wird versetzt. Ortsangabe, Zuordnung der Kanäle, Funktionsbeschreibung und Prüfnachweis werden unter derselben Objektkennung aktualisiert.",
+      "trap": "Ein 3D-Bild allein ist noch kein verlässliches Informationsmodell. Entscheidend sind konsistente Daten und ein geklärter Versionsstand.",
+      "question": "Was verbindet Bauteil und Prüfnachweis eindeutig?",
+      "choices": [
+        "Objektkennung",
+        "Bildschirmfarbe",
+        "Dateigröße"
+      ],
+      "answer": "Objektkennung",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "13-1",
+      "field": 13,
+      "title": "Fehlerbaum und Regressionstest",
+      "core": "Ein Fehlerbaum zerlegt eine Störung in mögliche Ursachen. ODER bedeutet, dass eine Ursache genügt. UND bedeutet, dass mehrere zugleich nötig sind.",
+      "why": "Wähle zu jedem Zweig einen prüfbaren Befund. Ein Regressionstest kontrolliert, ob zuvor intakte Funktionen nach der Änderung weiterlaufen.",
+      "example": "Nach einer neuen Lichtszene funktioniert der örtliche Taster, aber der Zentralbefehl fehlt. Vergleiche die Zuordnung vor und nach der Änderung. Prüfe anschließend beide Funktionen.",
+      "trap": "Eine verschwundene Fehlermeldung belegt nicht automatisch, dass der Kundenwunsch erfüllt ist.",
+      "question": "Was prüfst du nach Änderung eines Zentralbefehls zusätzlich?",
+      "choices": [
+        "Nur die Dateigröße",
+        "Nur den neuen Namen",
+        "Die bisherige örtliche Bedienung"
+      ],
+      "answer": "Die bisherige örtliche Bedienung",
+      "model": "logic",
+      "formula": ""
+    },
+    {
+      "id": "13-2",
+      "field": 13,
+      "title": "Wartung, Inspektion und Instandsetzung",
+      "core": "Inspektion ermittelt den Zustand. Wartung verzögert Abnutzung. Instandsetzung stellt die geforderte Funktion wieder her.",
+      "why": "Aus Befunden und Trends leitest du Maßnahmen ab. Eine Verbesserung erhöht die Zuverlässigkeit, ohne die geforderte Grundfunktion zu ändern.",
+      "example": "Ein Ventilator zeigt steigende Schwingungswerte. Die Inspektion erkennt den Trend, der Austausch eines defekten Lagers stellt die Funktion wieder her.",
+      "trap": "Ein Austausch ist erst mit Bewertung, Funktionsprüfung und aktualisiertem Nachweis abgeschlossen.",
+      "question": "Wie heißt die gezielte Ermittlung des Istzustands?",
+      "choices": [
+        "Instandsetzung",
+        "Inspektion",
+        "Angebot"
+      ],
+      "answer": "Inspektion",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "13-3",
+      "field": 13,
+      "title": "Energievergleich und Qualität",
+      "core": "Vergleiche Energieverbräuche auf derselben Bezugsbasis. Betriebszeit, Auslastung und Wetter können die Wirkung einer Änderung verdecken.",
+      "why": "Teile den Verbrauch durch die passende Nutzungsgröße und vergleiche dann die Kennzahlen vor und nach dem Umbau.",
+      "example": "Vorher 600 kWh in 100 h, nachher 700 kWh in 140 h. Die mittlere Leistung fällt von 6 auf 5 kW. Das entspricht rund 16,7 % weniger je Betriebsstunde.",
+      "trap": "Eine absolute Verbrauchszunahme kann trotz verbesserter Effizienz auftreten. Dokumentiere auch das Nutzungsprofil.",
+      "question": "Welcher Vergleich hilft bei veränderten Laufzeiten?",
+      "choices": [
+        "kWh je Betriebsstunde",
+        "Nur die Jahressumme",
+        "Nur der Anschaffungspreis"
+      ],
+      "answer": "kWh je Betriebsstunde",
+      "model": "battery",
+      "formula": ""
+    },
+    {
+      "id": "14-0",
+      "field": 14,
+      "title": "Rechte in der Ausbildung",
+      "core": "Der Betrieb organisiert das Erreichen des Ausbildungsziels und stellt erforderliche Ausbildungsmittel bereit. Auszubildende wirken aktiv mit und führen ihren Ausbildungsnachweis.",
+      "why": "Die Ausbildung beginnt nach dem BBiG mit einer Probezeit von mindestens einem und höchstens vier Monaten. Für eine Kündigung danach gelten andere Voraussetzungen.",
+      "example": "Ein Auftrag gehört nicht zum Ausbildungszweck und wird dauerhaft statt Lernaufgaben übertragen. Halte die Situation sachlich fest und sprich mit der Ausbildungsperson oder der Kammerberatung.",
+      "trap": "Weisungen sind im Rahmen der Ausbildung zu befolgen. Unsichere Tätigkeiten nicht eigenmächtig ausführen.",
+      "question": "Wie lang darf die regulär vereinbarte Probezeit nach § 20 BBiG höchstens sein?",
+      "choices": [
+        "Sechs Monate",
+        "Vier Monate",
+        "Ein Jahr"
+      ],
+      "answer": "Vier Monate",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "14-1",
+      "field": 14,
+      "title": "Kaufvertrag und Werkvertrag",
+      "core": "Beim Kauf schuldet die Verkäuferseite Übergabe und Eigentumsverschaffung der mangelfreien Sache. Beim Werkvertrag ist ein vereinbarter Erfolg geschuldet.",
+      "why": "Besitz bedeutet tatsächliche Sachherrschaft, Eigentum die rechtliche Zuordnung. Beides kann auseinanderfallen.",
+      "example": "Ein geliehenes Messgerät liegt bei dir. Du bist unmittelbarer Besitzer, Eigentümer bleibt der Verleiher. Der vereinbarte Bau einer funktionsfähigen Anlage kann ein Werk sein.",
+      "trap": "Für die rechtliche Einordnung zählt der Vertragsinhalt. Eine Rechnung allein entscheidet sie nicht.",
+      "question": "Woran erkennst du einen Werkvertrag im Grundfall?",
+      "choices": [
+        "Ein bestimmter Erfolg ist geschuldet",
+        "Eine Ware wird nur geliehen",
+        "Es muss stets Stundenlohn gelten"
+      ],
+      "answer": "Ein bestimmter Erfolg ist geschuldet",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "14-2",
+      "field": 14,
+      "title": "Brutto, Netto und Sozialversicherung",
+      "core": "Vom Bruttolohn gehen je nach Fall Steuern und Arbeitnehmerbeiträge ab. Der Arbeitgeber trägt zusätzliche eigene Kosten.",
+      "why": "Kranken-, Pflege-, Renten-, Arbeitslosen- und gesetzliche Unfallversicherung decken unterschiedliche Risiken. Die Beiträge zur gesetzlichen Unfallversicherung trägt im normalen Beschäftigungsverhältnis der Arbeitgeber.",
+      "example": "Bei 1.200 € brutto und im Beispiel insgesamt 250 € Abzügen bleiben 950 € Auszahlung. Das ist keine allgemeine Abgabenquote.",
+      "trap": "Eine Lohnabrechnung verwendet Netto anders als eine Verkaufsrechnung. Vergleiche immer die Bezugsgröße.",
+      "question": "Welcher Zweig ist für einen anerkannten Arbeitsunfall zuständig?",
+      "choices": [
+        "Arbeitslosenversicherung",
+        "Private Haftpflicht",
+        "Gesetzliche Unfallversicherung"
+      ],
+      "answer": "Gesetzliche Unfallversicherung",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "14-3",
+      "field": 14,
+      "title": "Markt und Wirtschaftlichkeit",
+      "core": "Knappheit zwingt zu Entscheidungen. Bei einem Variantenvergleich zählen Anschaffung, Betrieb, Lebensdauer und Folgekosten.",
+      "why": "Die einfache Amortisationszeit teilt die Mehrinvestition durch die jährliche Nettoersparnis. Sie ignoriert Zinsen und zeitlich wechselnde Werte.",
+      "example": "Eine effizientere Anlage kostet 900 € mehr und spart jährlich 180 € nach Wartung. Sie amortisiert sich statisch in fünf Jahren.",
+      "trap": "Bei kürzerer Nutzungsdauer reicht die Einsparung in diesem Modell nicht. Eine negative Ersparnis ergibt keine Amortisation.",
+      "question": "1.200 € Mehrkosten und 300 € Ersparnis pro Jahr ergeben wie viele Jahre?",
+      "choices": [
+        "3",
+        "4",
+        "9"
+      ],
+      "answer": "4",
+      "model": "cost",
+      "formula": "t = Mehrkosten / jährliche Ersparnis"
+    },
+    {
+      "id": "15-0",
+      "field": 15,
+      "title": "Vier Seiten einer Nachricht",
+      "core": "Eine Äußerung kann Sachinhalt, Selbstkundgabe, Beziehung und Appell zugleich vermitteln. Sender und Empfänger können unterschiedliche Seiten betonen.",
+      "why": "Frage getrennt nach der Information, dem Erleben des Senders, seiner Haltung zum Gegenüber und dem gewünschten Verhalten.",
+      "example": "„Das Protokoll fehlt noch.“ Sachebene ist das fehlende Protokoll. „Ich stehe unter Zeitdruck“ wäre Selbstkundgabe. „Bitte reich es ein“ wäre ein Appell.",
+      "trap": "„Du bist unzuverlässig“ ist eine mögliche Beziehungsdeutung und keine gesicherte Tatsache. Kläre sie durch Nachfragen.",
+      "question": "Welche Seite hörst du bei „Bitte gib mir die Werte heute“ besonders deutlich?",
+      "choices": [
+        "Beziehung",
+        "Selbstkundgabe",
+        "Appell"
+      ],
+      "answer": "Appell",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "15-1",
+      "field": 15,
+      "title": "Technisches Englisch",
+      "core": "Rated voltage bedeutet Bemessungsspannung, rated current Bemessungsstrom und output power abgegebene Leistung. Ein wiring diagram zeigt Verbindungen.",
+      "why": "Unterscheide input und output. Die Abkürzungen NC und NO beziehen sich auf den unbetätigten Zustand des Kontakts.",
+      "example": "„Normally closed contact opens when pressed“ beschreibt einen Öffner. Beim Drücken wird der leitende Pfad unterbrochen.",
+      "trap": "Power steht für Leistung, energy für Energie. Beim Lesen eines Datenblatts gehört die Einheit immer zur Übersetzung.",
+      "question": "Wofür steht normally open?",
+      "choices": [
+        "Öffner",
+        "Schließer",
+        "Kurzschluss"
+      ],
+      "answer": "Schließer",
+      "model": "w:1",
+      "formula": ""
+    },
+    {
+      "id": "15-2",
+      "field": 15,
+      "title": "Mitbestimmung und Interessen",
+      "core": "Beschäftigte und Arbeitgeber haben gemeinsame und unterschiedliche Interessen. Der Betriebsrat vertritt Beschäftigte im Betrieb, Tarifparteien verhandeln Tarifverträge.",
+      "why": "Bei einer Streitfrage trennst du Sachlage, Interessen und Handlungsoptionen. Ein Argument verbindet Behauptung, Begründung und überprüfbaren Beleg.",
+      "example": "Bei einer Änderung der Pausenorganisation stehen Betriebsablauf und Erholung im Raum. Ein Gespräch mit nachvollziehbaren Belastungsdaten macht die Positionen prüfbar.",
+      "trap": "Gewerkschaft und Betriebsrat haben verschiedene Aufgaben. Ein Betriebsrat handelt nicht als Tarifpartei.",
+      "question": "Wer verhandelt auf Arbeitnehmerseite einen Tarifvertrag?",
+      "choices": [
+        "Gewerkschaft",
+        "Einzelner Kunde",
+        "Berufsschulklasse"
+      ],
+      "answer": "Gewerkschaft",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "15-3",
+      "field": 15,
+      "title": "Ethik und Verantwortung",
+      "core": "Eine moralische Entscheidung betrifft Werte wie Sicherheit, Ehrlichkeit und Verantwortung. Ethik untersucht, wie solche Entscheidungen begründet werden.",
+      "why": "Benenne den Konflikt, die Betroffenen und die Folgen möglicher Handlungen. Prüfe, welche Pflichten auch unter Zeitdruck gelten.",
+      "example": "Eine fehlende Prüfung soll als erledigt eingetragen werden. Die ehrliche Dokumentation schützt spätere Nutzer und macht fehlende Arbeit sichtbar. Melde den offenen Punkt.",
+      "trap": "Ein Terminvorteil rechtfertigt keinen erfundenen Nachweis. Trenne nachvollziehbare Fakten von Vermutungen.",
+      "question": "Was ist bei einem fehlenden Prüfnachweis angemessen?",
+      "choices": [
+        "Messwert schätzen und unterschreiben",
+        "Den Eintrag rückdatieren",
+        "Offen dokumentieren und zuständige Person informieren"
+      ],
+      "answer": "Offen dokumentieren und zuständige Person informieren",
+      "model": "",
+      "formula": ""
+    },
+    {
+      "id": "15-4",
+      "field": 15,
+      "title": "Ergonomie und Gesundheit",
+      "core": "Belastung hängt unter anderem von Kraft, Wiederholung, Haltung und Dauer ab. Technische Verbesserungen können die Belastung an der Quelle verringern.",
+      "why": "Das TOP-Prinzip priorisiert technische, danach organisatorische und anschließend persönliche Maßnahmen, sofern die Gefahr nicht schon beseitigt werden kann.",
+      "example": "Eine geeignete Hebehilfe verringert die nötige Kraft. Ein geplanter Aufgabenwechsel reduziert zusätzlich die Dauer einseitiger Belastung.",
+      "trap": "Sportlicher Ausgleich ersetzt keine Gefährdungsbeurteilung. Ungeeignete Arbeitsbedingungen müssen fachgerecht verändert werden.",
+      "question": "Welche Maßnahme ist technisch?",
+      "choices": [
+        "Schichtwechsel",
+        "Hebehilfe",
+        "Unterweisung"
+      ],
+      "answer": "Hebehilfe",
+      "model": "",
+      "formula": ""
+    }
+  ],
+  "jobs": [
+    {
+      "id": 8,
+      "title": "Läuft der Motor zu langsam?",
+      "story": "Eine Werkstatt meldet eine zu langsame Pumpe. Am Typenschild stehen 50 Hz, vier Pole und 1.440 min⁻¹. Unter Nennlast misst du 1.440 min⁻¹.",
+      "question": "Womit vergleichst du den Messwert zuerst?",
+      "choices": [
+        "Mit der Nenndrehzahl unter gleicher Last",
+        "Nur mit der Frequenz in Hz",
+        "Immer mit 3.000 min⁻¹"
+      ],
+      "answer": "Mit der Nenndrehzahl unter gleicher Last",
+      "hint": "Vier Pole ergeben zwei Polpaare. Das Drehfeld ist schneller als der Käfigläufer.",
+      "model": "motor",
+      "task": "Stelle 50 Hz und zwei Polpaare ein. Finde den Schlupf, bei dem der Rotor 1.440 min⁻¹ erreicht.",
+      "result": "Die gemessene Drehzahl entspricht hier dem Typenschild. Vier Prozent Schlupf erklären den Unterschied zum Drehfeld.",
+      "lessonID": "8-0",
+      "target": [
+        50,
+        2,
+        4
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Der Taster soll loslassen dürfen",
+      "story": "Ein Modellförderband soll nach kurzem Startsignal weiterlaufen. Stopp soll Vorrang haben.",
+      "question": "Wie bleibt die Spule nach dem Loslassen erregt?",
+      "choices": [
+        "Über ihren eigenen Hilfsschließer",
+        "Über den dauerhaft geöffneten Startkontakt",
+        "Durch einen zweiten Stopptaster in Reihe"
+      ],
+      "answer": "Über ihren eigenen Hilfsschließer",
+      "hint": "Die Spule muss sich nach dem Anziehen einen zweiten Weg offenhalten.",
+      "model": "w:6",
+      "task": "Baue die Selbsthaltung und prüfe sie mit allen Zuständen.",
+      "result": "Start überbrückt die offene Haltestrecke kurzzeitig. Danach hält K1. Der gemeinsame Stopp unterbricht beide Wege.",
+      "lessonID": "3-2",
+      "target": []
+    },
+    {
+      "id": 5,
+      "title": "Der FI meldet eine Differenz",
+      "story": "Ein Prüfmodell zeigt 5 A im Hinleiter. Im zugehörigen Rückleiter werden nur 4,967 A gemessen.",
+      "question": "Worauf reagiert der FI im Modell?",
+      "choices": [
+        "Auf den fehlenden Rückstrom",
+        "Auf die Wirkleistung",
+        "Auf die Leiterlänge allein"
+      ],
+      "answer": "Auf den fehlenden Rückstrom",
+      "hint": "Vergleiche die Ströme am selben Messort. Eine Überlast und eine Stromdifferenz sind verschiedene Fehlerbilder.",
+      "model": "rcd",
+      "task": "Rekonstruiere 5 A Hin- und 4,967 A Rückstrom. Verwende 30 mA als Vergleichswert.",
+      "result": "Die Differenz beträgt 33 mA. Das Modell vergleicht nur Beträge. Es erlaubt keine Aussage über die reale Auslösezeit oder die Fehlerursache.",
+      "lessonID": "5-6",
+      "target": [
+        5,
+        33,
+        30
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Der Tank schaltet zu oft",
+      "story": "Eine Füllpumpe schaltet bei kleinen Wellen dauernd um. Sie soll bei 25 % starten und erst ab 75 % stoppen.",
+      "question": "Welches Verhalten brauchst du dazwischen?",
+      "choices": [
+        "Den letzten Schaltzustand beibehalten",
+        "Bei jedem Zyklus umschalten",
+        "Immer abschalten"
+      ],
+      "answer": "Den letzten Schaltzustand beibehalten",
+      "hint": "Zwei Schaltpunkte und ein Speicher vermeiden das Pendeln um eine einzige Grenze.",
+      "model": "tank",
+      "task": "Starte durch Absenken auf höchstens 25 %. Fülle dann auf 50 %, ohne vorher die obere Grenze zu erreichen.",
+      "result": "Bei 50 % kann die Pumpe an oder aus sein. Ihre Vorgeschichte macht den Unterschied.",
+      "lessonID": "7-3",
+      "target": [
+        50
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Die zu helle Kontrolllampe",
+      "story": "Im Ersatzmodell hat eine Leuchte 120 Ω. Sie soll mit 100 mA betrieben werden.",
+      "question": "Was kannst du bei bekanntem Widerstand berechnen?",
+      "choices": [
+        "Die erforderliche Spannung",
+        "Die Lichtfarbe",
+        "Die Lebensdauer"
+      ],
+      "answer": "Die erforderliche Spannung",
+      "hint": "Im ohmschen Ersatzmodell bestimmt U / R den Strom.",
+      "model": "ohm",
+      "task": "Stelle 120 Ω ein und suche die Spannung für genau 100 mA.",
+      "result": "0,1 A mal 120 Ω ergeben 12 V. Die Leistung ist 1,2 W. Eine reale Lampe kann temperaturabhängig sein.",
+      "lessonID": "1-1",
+      "target": [
+        12,
+        120
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Licht an beiden Türen",
+      "story": "Im Flur soll jeder der beiden Schalter das Licht jederzeit umschalten können.",
+      "question": "Welche Bauteile passen?",
+      "choices": [
+        "Zwei Wechsler",
+        "Zwei Öffner in Reihe",
+        "Zwei parallele Schließer"
+      ],
+      "answer": "Zwei Wechsler",
+      "hint": "Ein Wechsler wählt einen von zwei möglichen Wegen aus.",
+      "model": "w:3",
+      "task": "Verbinde beide Wechsler mit der Modellleuchte. Teste beide Stromwege.",
+      "result": "Der Zustand jedes einzelnen Schalters kehrt die Funktion um. Vertauschte Korrespondierende ändern nur die Ausgangslage.",
+      "lessonID": "2-2",
+      "target": []
+    },
+    {
+      "id": 4,
+      "title": "Zu wenig Adressen",
+      "story": "Die Werkstatt plant ein eigenes IPv4-Subnetz für 45 Geräte inklusive Gateway.",
+      "question": "Wie viele Adressen sind in einem üblichen kleinen Subnetz reserviert?",
+      "choices": [
+        "Zwei für Netz und Broadcast",
+        "Keine",
+        "Vier für DNS"
+      ],
+      "answer": "Zwei für Netz und Broadcast",
+      "hint": "Von der Gesamtzahl werden hier die Netzadresse und die Broadcastadresse abgezogen.",
+      "model": "ip",
+      "task": "Wähle das kleinste übliche Netz, das mindestens 45 vergebbare Hostadressen bietet.",
+      "result": "Sechs Hostbits ergeben 64 Adressen und 62 nutzbare. Fünf Hostbits liefern nur 30 nutzbare Adressen.",
+      "lessonID": "4-0",
+      "target": [
+        26
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Der Drucksensor zeigt null",
+      "story": "Ein 4–20-mA-Sensor überwacht 0 bis 200 bar. Das Display soll bei der Prüfung 50 bar anzeigen.",
+      "question": "Welcher Strom bedeutet regulär 0 bar?",
+      "choices": [
+        "4 mA",
+        "0 mA",
+        "20 mA"
+      ],
+      "answer": "4 mA",
+      "hint": "Der lebende Nullpunkt ermöglicht es, Signalausfall und Messbereichsanfang zu unterscheiden.",
+      "model": "sensor",
+      "task": "Wähle 200 bar als Endwert und stelle das Signal für 50 bar ein.",
+      "result": "Ein Viertel von 16 mA sind 4 mA. Mit dem Anfangswert ergeben sich 8 mA.",
+      "lessonID": "6-2",
+      "target": [
+        8,
+        200
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Zu wenig Pegel an der Dose",
+      "story": "Ein Signal mit 70 dBµV verliert auf dem Weg 9 dB. Im Aufgabenmodell sind 73 dBµV am Ziel vereinbart.",
+      "question": "Wie behandelst du Leitung und Dose?",
+      "choices": [
+        "Beide Dämpfungen addieren",
+        "Die Pegel multiplizieren",
+        "Nur den größten Verlust zählen"
+      ],
+      "answer": "Beide Dämpfungen addieren",
+      "hint": "In logarithmischer Darstellung werden die Verluste einer Kette addiert.",
+      "model": "level",
+      "task": "Stelle 70 dBµV und 9 dB Verlust ein. Gleiche auf 73 dBµV aus.",
+      "result": "Die Modellverstärkung von 12 dB gleicht den Verlust aus und erhöht den Eingangspegel um weitere 3 dB. Die Signalqualität bleibt separat zu prüfen.",
+      "lessonID": "9-2",
+      "target": [
+        70,
+        9,
+        12
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Die Werkbank liegt im Schatten",
+      "story": "Für 24 m² sind im Rechenbeispiel 480 lx im Mittel vereinbart. Jede Leuchte liefert 3.000 lm. Nutzungsgrad 0,6 und Wartungsfaktor 0,8 sind vorgegeben.",
+      "question": "Wie wirkt der Wartungsfaktor 0,8?",
+      "choices": [
+        "Er reduziert den berechneten Lichtstrom um 20 %",
+        "Er verdoppelt die Lichtausbeute",
+        "Er verändert die Raumfläche"
+      ],
+      "answer": "Er reduziert den berechneten Lichtstrom um 20 %",
+      "hint": "Die beiden Faktoren multiplizieren den verfügbaren Lichtstrom.",
+      "model": "light",
+      "task": "Wähle 24 m² und 3.000 lm pro Leuchte. Erreiche 480 lx mit möglichst wenigen Leuchten.",
+      "result": "Pro Leuchte kommen rechnerisch 1.440 lm auf der Fläche an. Acht Stück ergeben 11.520 lm und damit 480 lx.",
+      "lessonID": "10-0",
+      "target": [
+        24,
+        3000,
+        8
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Viel Solarstrom, trotzdem Netzbezug",
+      "story": "Ein Haus erzeugt 5.000 kWh und verbraucht 4.000 kWh pro Jahr. Der Netzbezug liegt bei 2.000 kWh. Kein Speicher.",
+      "question": "Wieso kauft das Haus Energie ein?",
+      "choices": [
+        "Erzeugung und Verbrauch fallen zeitlich auseinander",
+        "Erzeugungsüberschuss schließt Bezug aus",
+        "kWp entspricht immer kWh"
+      ],
+      "answer": "Erzeugung und Verbrauch fallen zeitlich auseinander",
+      "hint": "Eine Jahresbilanz sagt wenig über die Energiebilanz einzelner Stunden aus.",
+      "model": "solar",
+      "task": "Stelle die Jahreswerte und die direkt genutzte Energie so ein, dass der Netzbezug stimmt.",
+      "result": "2.000 kWh direkt genutzter Strom decken 50 % des Verbrauchs. Das entspricht 40 % der Erzeugung.",
+      "lessonID": "11-2",
+      "target": [
+        5000,
+        4000,
+        2000
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Zwei Autos teilen sich den Anschluss",
+      "story": "Eine Werkstatt hat in unserem vereinfachten Modell 30 kW Gesamtbudget. Zwei Ladepunkte sollen gleich viel erhalten. Andere Verbraucher benötigen 18 kW.",
+      "question": "Was musst du zuerst berücksichtigen?",
+      "choices": [
+        "Die gleichzeitige Gebäudelast",
+        "Nur die Akkukapazität",
+        "Die Fahrzeugfarbe"
+      ],
+      "answer": "Die gleichzeitige Gebäudelast",
+      "hint": "Übrig bleibt das Gesamtbudget abzüglich der aktuellen Last.",
+      "model": "charge",
+      "task": "Stelle die beiden Lastwerte ein. Verteile den Rest auf zwei Fahrzeuge.",
+      "result": "Rechnerisch bleiben 6 kW pro Fahrzeug. Phasenlasten und die jeweiligen Gerätegrenzen sind zusätzlich zu prüfen.",
+      "lessonID": "12-1",
+      "target": [
+        30,
+        18,
+        2
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Umbau mit Nebenwirkung",
+      "story": "Die Beleuchtung soll nach einer Änderung nur bei erteilter Freigabe und einer lokalen Anforderung leuchten. Bei der Abnahme wurden nur beide aktiven Signale geprüft.",
+      "question": "Welcher Test deckt eine überbrückte Freigabe auf?",
+      "choices": [
+        "Anforderung ein, Freigabe aus",
+        "Beide ein",
+        "Nur Planstand ansehen"
+      ],
+      "answer": "Anforderung ein, Freigabe aus",
+      "hint": "Die fehlende Freigabe muss das Einschalten auch bei angeforderter Beleuchtung verhindern.",
+      "model": "w:1",
+      "task": "Stelle die UND-Funktion im Prüfmodell her und kontrolliere alle Eingangskombinationen.",
+      "result": "Nur bei zwei geschlossenen Schaltern leuchtet E1. Halte auch die negativen Testfälle im Revisionsprotokoll fest.",
+      "lessonID": "13-1",
+      "target": []
+    },
+    {
+      "id": 14,
+      "title": "Der Kunde fragt nach dem Endpreis",
+      "story": "Für den Auftrag stehen 240 € Material und vier Stunden zu je 60 € netto im Angebot. Im Beispiel gelten 19 % Umsatzsteuer.",
+      "question": "Wie berechnest du den Bruttowert?",
+      "choices": [
+        "Den Nettobetrag mit 1,19 multiplizieren",
+        "Den Bruttowert mit 0,81 multiplizieren",
+        "Immer 19 Euro addieren"
+      ],
+      "answer": "Den Nettobetrag mit 1,19 multiplizieren",
+      "hint": "Die Steuer bezieht sich auf den gesamten Nettobetrag im Beispiel.",
+      "model": "cost",
+      "task": "Gib die vereinbarten Werte ein und prüfe den Rechnungsbetrag.",
+      "result": "480 € netto ergeben 91,20 € Umsatzsteuer und einen Endpreis von 571,20 €.",
+      "lessonID": "14-2",
+      "target": [
+        240,
+        4,
+        60
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "symbol": "no",
+      "title": "Schließer · NO",
+      "lesson": "3-0",
+      "meaning": "Im unbetätigten Zustand ist der Kontakt offen. Betätigung verbindet die beiden Anschlüsse.",
+      "example": "Ein Starttaster gibt beim Drücken das Startsignal frei.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "nc",
+      "title": "Öffner · NC",
+      "lesson": "3-0",
+      "meaning": "Der Ruhekontakt leitet und wird beim Betätigen unterbrochen.",
+      "example": "Ein Stoppkontakt unterbricht die modellierte Selbsthaltung.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "swap",
+      "title": "Wechsler",
+      "lesson": "2-2",
+      "meaning": "Der gemeinsame Anschluss wird wahlweise mit einem von zwei Abgängen verbunden.",
+      "example": "Zwei Wechsler ermöglichen das Lichtschalten an beiden Flurenden.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "crossOff",
+      "title": "Kreuzschalter",
+      "lesson": "2-2",
+      "meaning": "Zwei Wege werden gemeinsam gerade oder gekreuzt durchgeschaltet.",
+      "example": "Als zusätzliche Schaltstelle liegt er zwischen zwei Wechslern.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "r",
+      "title": "Widerstand",
+      "lesson": "1-1",
+      "meaning": "Das Rechteck steht für einen Widerstand, der den Strom begrenzt und elektrische Energie in Wärme umsetzt.",
+      "example": "Ein Widerstand mit 1 kΩ nimmt bei 10 V eine Leistung von 0,1 W auf.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "var",
+      "title": "Veränderlicher Widerstand",
+      "lesson": "1-4",
+      "meaning": "Der schräge Pfeil zeigt die Einstellbarkeit des Widerstandswertes.",
+      "example": "Ein Stellwiderstand kann im Modell den Strom einer Last verändern.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "fuse",
+      "title": "Schmelzsicherung",
+      "lesson": "2-4",
+      "meaning": "Ein Schmelzleiter erwärmt sich bei Überstrom und trennt abhängig von Strom und Zeit den Strompfad.",
+      "example": "Eine träge Charakteristik kann kurze Einschaltspitzen zulassen. Die Kennlinie entscheidet.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "cap",
+      "title": "Kondensator",
+      "lesson": "1-8",
+      "meaning": "Zwei leitende Flächen sind durch ein Dielektrikum getrennt. Das elektrische Feld speichert Energie.",
+      "example": "Eine größere Kapazität verlängert die Ladezeit am gleichen Widerstand.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "coil",
+      "title": "Spule",
+      "lesson": "5-1",
+      "meaning": "Der Leiter erzeugt bei Stromfluss ein Magnetfeld. Eine Stromänderung induziert eine entgegenwirkende Spannung.",
+      "example": "Bei doppelter Frequenz verdoppelt sich XL einer idealen Spule.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "cell",
+      "title": "Galvanische Zelle",
+      "lesson": "1-0",
+      "meaning": "Der längere Strich kennzeichnet den positiven Pol einer einzelnen Gleichspannungszelle.",
+      "example": "Zwei gleichsinnig in Reihe liegende 1,5-V-Zellen liefern ideal 3 V.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "ac",
+      "title": "Wechselspannungsquelle",
+      "lesson": "5-0",
+      "meaning": "Eine sinusartige Welle im Kreis kennzeichnet eine Wechselquelle.",
+      "example": "Bei 50 Hz dauert ein Zyklus 20 ms.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "bulb",
+      "title": "Leuchte",
+      "lesson": "2-2",
+      "meaning": "Kreis mit diagonalem Kreuz. Das Zeichen beschreibt die Leuchtfunktion ohne die genaue Lampentechnik festzulegen.",
+      "example": "Im Labor ist E1 die Anzeige des geschlossenen Stromwegs.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "motor",
+      "title": "Motor",
+      "lesson": "8-0",
+      "meaning": "Der Buchstabe M im Kreis steht für einen Motor. Zusatzangaben können die Stromart festlegen.",
+      "example": "M1 setzt elektrische Leistung in eine drehende Bewegung um.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "gen",
+      "title": "Generator",
+      "lesson": "8-1",
+      "meaning": "Der Generator wandelt mechanische Antriebsleistung in elektrische Leistung um.",
+      "example": "Beim Bremsen kann eine elektrische Maschine generatorisch arbeiten.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "volt",
+      "title": "Voltmeter",
+      "lesson": "1-6",
+      "meaning": "V im Kreis steht für Spannungsmessung. Im Modell wird die Potentialdifferenz zweier Punkte ermittelt.",
+      "example": "Ein hoher Eingangswiderstand mindert Rückwirkungen auf den Teiler.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "amp",
+      "title": "Amperemeter",
+      "lesson": "1-6",
+      "meaning": "A im Kreis steht für Strommessung. Im Modell führt es den Strom des untersuchten Zweigs.",
+      "example": "Ein parallel zur idealen Quelle liegender Strommessbereich wäre ein Kurzschluss.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "diode",
+      "title": "Diode",
+      "lesson": "1-7",
+      "meaning": "Der Querstrich bezeichnet die Kathodenseite. In Durchlassrichtung fließt technischer Strom von Anode zu Kathode.",
+      "example": "Eine Gleichrichterdiode lässt im einfachen Modell nur eine Halbwelle passieren.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "led",
+      "title": "Leuchtdiode · LED",
+      "lesson": "1-7",
+      "meaning": "Zwei nach außen gerichtete Pfeile kennzeichnen Lichtabgabe.",
+      "example": "Beim Betrieb an einer Spannungsquelle ist eine passende Strombegrenzung erforderlich.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "relay",
+      "title": "Relaisspule",
+      "lesson": "3-2",
+      "meaning": "Eine erregte Spule verändert die Stellung zugehöriger Kontakte. A1 und A2 bezeichnen häufig die Spulenanschlüsse.",
+      "example": "K1 als Spule und K1 als Kontakt gehören im aufgelösten Plan zusammen.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "join",
+      "title": "Verbindungspunkt",
+      "lesson": "1-4",
+      "meaning": "Der ausgefüllte Knoten verbindet Leiter elektrisch.",
+      "example": "In einer Parallelschaltung teilt sich hier der Gesamtstrom.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "over",
+      "title": "Leitungskreuzung ohne Verbindung",
+      "lesson": "2-1",
+      "meaning": "Die gezeichnete Brücke führt einen Leiter über den anderen hinweg.",
+      "example": "Zwei getrennte Stromkreise dürfen sich in der Zeichnung kreuzen. Die Legende klärt die Darstellung.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "earth",
+      "title": "Erde",
+      "lesson": "5-5",
+      "meaning": "Das Zeichen mit kürzer werdenden Querstrichen kennzeichnet einen Erdbezug.",
+      "example": "Ein Bezugspunkt in der Schaltung ist nicht automatisch ein nachgewiesener Schutzleiteranschluss.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "class2",
+      "title": "Schutzklasse II",
+      "lesson": "5-9",
+      "meaning": "Das Doppelquadrat kennzeichnet doppelte oder verstärkte Isolierung.",
+      "example": "Aus dem Werkstoff eines Gehäuses allein kannst du diese Klasse nicht ableiten.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "and",
+      "title": "UND-Gatter",
+      "lesson": "3-1",
+      "meaning": "Im Funktionsplan kennzeichnet das kaufmännische Und die gemeinsame Freigabe aller Eingänge.",
+      "example": "Bei 1 und 0 ist der Ausgang 0.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "or",
+      "title": "ODER-Gatter",
+      "lesson": "3-1",
+      "meaning": "Mindestens ein aktiver Eingang setzt den Ausgang auf 1.",
+      "example": "Zwei gleichzeitig betätigte Schließer erfüllen die Bedingung ebenfalls.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "xor",
+      "title": "Exklusiv-ODER",
+      "lesson": "3-1",
+      "meaning": "Bei zwei Eingängen ist der Ausgang nur bei ungleichen Werten aktiv.",
+      "example": "01 und 10 sind aktiv, 00 und 11 sind inaktiv.",
+      "group": "Schaltzeichen"
+    },
+    {
+      "symbol": "",
+      "title": "Ausschaltung",
+      "lesson": "2-2",
+      "meaning": "Ein einzelner Schaltkontakt bestimmt den Zustand einer Leuchte.",
+      "example": "Das Labor prüft offenen und geschlossenen Zustand.",
+      "group": "Schaltungen"
+    },
+    {
+      "symbol": "",
+      "title": "Wechselschaltung",
+      "lesson": "2-2",
+      "meaning": "Die zwei Wechsler wählen je eine korrespondierende Leitung. Bei einem durchgängigen Weg leuchtet die Lampe.",
+      "example": "Ein einzelner Wechsel kehrt den Zustand um. Welche Wippenstellung dafür steht, hängt von der Zuordnung ab.",
+      "group": "Schaltungen"
+    },
+    {
+      "symbol": "",
+      "title": "Kreuzschaltung",
+      "lesson": "2-2",
+      "meaning": "Ein Kreuzschalter tauscht zwei korrespondierende Wege zwischen den beiden Wechslern.",
+      "example": "Drei Schalter ergeben acht mögliche Stellungen.",
+      "group": "Schaltungen"
+    },
+    {
+      "symbol": "",
+      "title": "Serienschaltung in der Installation",
+      "lesson": "2-2",
+      "meaning": "Ein Serienschalter besitzt zwei einzeln betätigte Schaltwege für zwei Verbrauchergruppen mit gemeinsamem Eingang.",
+      "example": "Eine Doppelleuchte mit getrennt schaltbaren Gruppen ist elektrisch keine Reihenschaltung der Lampen.",
+      "group": "Schaltungen"
+    },
+    {
+      "symbol": "",
+      "title": "Stromstoßschaltung",
+      "lesson": "3-2",
+      "meaning": "Ein Impuls wechselt den gespeicherten Zustand eines Stromstoßschalters.",
+      "example": "Mehrere Taster können dieselbe Flurbeleuchtung umschalten.",
+      "group": "Schaltungen"
+    },
+    {
+      "symbol": "",
+      "title": "Treppenlichtautomat",
+      "lesson": "7-2",
+      "meaning": "Ein Tastimpuls startet eine begrenzte Einschaltdauer. Das Nachtriggern hängt vom Gerät ab.",
+      "example": "Im Unterschied zum Stromstoßschalter endet die Beleuchtung ohne zweiten Tastimpuls.",
+      "group": "Schaltungen"
+    },
+    {
+      "symbol": "",
+      "title": "Selbsthaltung",
+      "lesson": "3-2",
+      "meaning": "Der Hilfskontakt des angezogenen Schützes führt die Ansteuerung nach dem Loslassen weiter.",
+      "example": "Ein Stopp im gemeinsamen Weg hebt die Selbsthaltung auf.",
+      "group": "Schaltungen"
+    },
+    {
+      "symbol": "",
+      "title": "Verriegelung",
+      "lesson": "7-4",
+      "meaning": "Eine Bedingung verhindert eine unzulässige Kombination von Ausgängen.",
+      "example": "Die Laufbefehle vorwärts und rückwärts dürfen nicht gleichzeitig wirksam werden.",
+      "group": "Schaltungen"
+    },
+    {
+      "symbol": "",
+      "title": "Stern-Dreieck-Anlauf",
+      "lesson": "8-5",
+      "meaning": "Beim Anlauf in Stern sinkt die Wicklungsspannung. Bei passendem Motor wird der Nennbetrieb in Dreieck erreicht.",
+      "example": "Das geringere Startmoment muss für den Hochlauf ausreichen. Wicklungsspannung und Last sind entscheidend.",
+      "group": "Schaltungen"
+    },
+    {
+      "symbol": "",
+      "title": "Belasteter Spannungsteiler",
+      "lesson": "1-4",
+      "meaning": "Die angeschlossene Last liegt parallel zum unteren Widerstand und senkt den Ausgangswert.",
+      "example": "Bei drei gleichen Widerständen und 12 V erhältst du belastet 4 V statt 6 V.",
+      "group": "Schaltungen"
+    },
+    {
+      "symbol": "",
+      "title": "Stromlaufplan",
+      "lesson": "2-1",
+      "meaning": "Die Funktion und elektrische Verbindung stehen im Vordergrund. Die räumliche Anordnung kann davon abweichen.",
+      "example": "Ein Relais kann an mehreren Stellen unter derselben Kennung erscheinen.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "Klemmenplan",
+      "lesson": "2-1",
+      "meaning": "Ordnet Klemmenleisten, Anschlüsse und Ziele zu und kann Brücken dokumentieren.",
+      "example": "Die Zuordnung X1 und Klemmennummer 3 unterscheidet den Anschluss von X2 mit derselben Nummer.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "Installationsplan",
+      "lesson": "2-1",
+      "meaning": "Zeigt Betriebsmittel am vorgesehenen Ort im Grundriss.",
+      "example": "Der Plan beantwortet, auf welcher Seite der Tür der Taster liegt.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "Kontaktplan · KOP",
+      "lesson": "7-0",
+      "meaning": "Eine grafische SPS-Sprache verknüpft logische Abfragen und Zuweisungen wie Kontaktpfade.",
+      "example": "Eine Öffnerabfrage testet ein falsches Bit. Die mechanische Art des Feldkontakts ist davon unabhängig.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "FI · RCD · RCCB",
+      "lesson": "5-6",
+      "meaning": "RCD ist der Oberbegriff für Fehlerstrom-Schutzeinrichtungen. Ein RCCB besitzt keinen integrierten Überstromschutz.",
+      "example": "Die Angaben in A und mA betreffen verschiedene Eigenschaften.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "LS · MCB",
+      "lesson": "5-6",
+      "meaning": "Ein Leitungsschutzschalter unterbricht unzulässigen Überstrom über thermische und magnetische Auslösung.",
+      "example": "Bei einem B16 steht B für den Kennlinienbereich und 16 für den Bemessungsstrom in A.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "FI/LS · RCBO",
+      "lesson": "5-6",
+      "meaning": "Kombiniert Fehlerstromschutz mit Überstromschutz in einem Gerät.",
+      "example": "Ein einzelner Endstromkreis kann so seine eigene Fehlerstromüberwachung erhalten.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "PE · Schutzleiter",
+      "lesson": "5-5",
+      "meaning": "Dient dem Schutz gegen elektrischen Schlag. Er ist kein vorgesehener Rückleiter für den normalen Laststrom.",
+      "example": "Bei Schutzklasse I verbindet er die zu schützenden leitfähigen Körper mit dem Schutzsystem.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "N · Neutralleiter",
+      "lesson": "5-5",
+      "meaning": "Ist mit dem Neutralpunkt verbunden und kann Betriebsstrom führen.",
+      "example": "Unsymmetrische Lasten können Neutralleiterstrom verursachen. Er darf nicht als spannungsfrei angenommen werden.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "PEN",
+      "lesson": "5-5",
+      "meaning": "Vereinigt die Funktionen des Schutzleiters und Neutralleiters im betreffenden Netzabschnitt.",
+      "example": "Eine Unterbrechung kann gefährliche Potentiale an berührbaren Teilen verursachen.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "Schutzpotentialausgleich",
+      "lesson": "5-5",
+      "meaning": "Verbindet dafür vorgesehene leitfähige Teile, um gefährliche Potentialunterschiede zu begrenzen.",
+      "example": "Fremde leitfähige Teile können ein Potential von außen einführen. Die Beurteilung ist Teil der Fachplanung.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "SELV und PELV",
+      "lesson": "5-9",
+      "meaning": "Beide Konzepte beruhen auf Kleinspannung und sicherer Trennung. Bei PELV kann ein Erdbezug vorgesehen sein.",
+      "example": "Eine beliebige 12-V-Quelle ist ohne Nachweis der Schutzbedingungen nicht automatisch SELV.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "SPD",
+      "lesson": "10-4",
+      "meaning": "Ein Überspannungsschutzgerät begrenzt transiente Überspannungen und leitet Stoßströme ab.",
+      "example": "Ein gerätenaher Schutz allein ersetzt keine abgestimmte Schutzplanung.",
+      "group": "Pläne & Schutz"
+    },
+    {
+      "symbol": "",
+      "title": "Ampere · A",
+      "lesson": "1-0",
+      "meaning": "Ein Ampere entspricht einem Coulomb je Sekunde.",
+      "example": "250 mA entsprechen 0,25 A.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Volt · V",
+      "lesson": "1-0",
+      "meaning": "Ein Volt entspricht einem Joule pro Coulomb.",
+      "example": "12 V bedeuten 12 J Energieumsatz je transportiertem Coulomb.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Ohm · Ω",
+      "lesson": "1-1",
+      "meaning": "Ein Ohm ist ein Volt pro Ampere.",
+      "example": "4,7 kΩ sind 4.700 Ω.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Watt · W",
+      "lesson": "1-5",
+      "meaning": "Ein Watt entspricht einem Joule je Sekunde.",
+      "example": "Ein Gerät mit 100 W wandelt in zehn Sekunden 1.000 J um.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Kilowattstunde · kWh",
+      "lesson": "1-5",
+      "meaning": "Eine Energieeinheit. 1 kWh entspricht 3,6 Millionen Joule.",
+      "example": "Eine Leistung von 2 kW für eine halbe Stunde ergibt 1 kWh.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Hertz · Hz",
+      "lesson": "5-0",
+      "meaning": "Anzahl vollständiger Schwingungen pro Sekunde.",
+      "example": "50 Hz entsprechen einer Periodendauer von 20 ms.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Henry · H",
+      "lesson": "5-1",
+      "meaning": "Einheit der Induktivität. Sie verbindet Stromänderung und induzierte Spannung.",
+      "example": "100 mH entsprechen 0,1 H.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Farad · F",
+      "lesson": "1-8",
+      "meaning": "Kapazität ist Ladung je Spannung. Ein Farad entspricht einem Coulomb pro Volt.",
+      "example": "100 µF ergeben 0,0001 F.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Scheinleistung · VA",
+      "lesson": "5-3",
+      "meaning": "Produkt von Effektivspannung und Effektivstrom im einphasigen Fall.",
+      "example": "230 V und 2 A entsprechen 460 VA.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Blindleistung · var",
+      "lesson": "5-3",
+      "meaning": "Im sinusförmigen Fall ist Q der Anteil S · sin φ.",
+      "example": "Bei 1 kVA und 30° Phasenwinkel sind das 500 var.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "cos φ",
+      "lesson": "5-3",
+      "meaning": "Verhältnis von Wirk- zu Scheinleistung bei Sinusgrößen.",
+      "example": "800 W bei 1.000 VA ergeben 0,8. Der Wirkungsgrad ist eine andere Größe.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Schlupf · s",
+      "lesson": "8-0",
+      "meaning": "Relative Drehzahldifferenz zwischen Drehfeld und Rotor.",
+      "example": "60 von 1.500 min⁻¹ sind 4 %.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Drehmoment · Nm",
+      "lesson": "8-3",
+      "meaning": "Das Moment ist Kraft mal senkrechter Hebelarm.",
+      "example": "20 N quer zu einem 0,3 m langen Hebel ergeben 6 Nm.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "Lux und Lumen",
+      "lesson": "10-0",
+      "meaning": "Lux ist Lumen pro Quadratmeter. Lumen beschreibt den Lichtstrom.",
+      "example": "Bei gleicher Lichtmenge sinkt die mittlere Beleuchtungsstärke mit zunehmender Fläche.",
+      "group": "Größen & Einheiten"
+    },
+    {
+      "symbol": "",
+      "title": "DHCP",
+      "lesson": "4-1",
+      "meaning": "Verteilt IP-Konfigurationen mit einer zeitlich begrenzten Gültigkeit.",
+      "example": "Die Netzmaske kann zusammen mit Gateway und DNS-Server zugewiesen werden.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "DNS",
+      "lesson": "4-1",
+      "meaning": "Übersetzt Namen in zugehörige Einträge, unter anderem IP-Adressen.",
+      "example": "Funktioniert die IP-Verbindung, aber nicht der Name, prüfe die Namensauflösung.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "Gateway",
+      "lesson": "4-0",
+      "meaning": "Ein Router für Ziele außerhalb des lokalen Netzes.",
+      "example": "Ein fehlendes Standardgateway kann lokale Kommunikation erlauben und entfernte Ziele unerreichbar machen.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "PoE",
+      "lesson": "4-2",
+      "meaning": "Power over Ethernet ermöglicht Stromversorgung und Daten über kompatible Ethernet-Verbindungen.",
+      "example": "Die Summe häufiger Spitzenlasten muss ins Leistungsbudget passen.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "KNX",
+      "lesson": "9-0",
+      "meaning": "Ein System zur Gebäudeautomation. Gruppenadressen verknüpfen passende Kommunikationsobjekte.",
+      "example": "Ein Sensor kann über eine Adresse mehrere Leuchten ansprechen.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "SPS · PLC",
+      "lesson": "7-0",
+      "meaning": "Eine speicherprogrammierbare Steuerung verarbeitet Eingangsinformationen per Programm und steuert Ausgänge an.",
+      "example": "Ein kurzes Signal kann zwischen zwei Abtastungen liegen.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "TON und TOF",
+      "lesson": "7-2",
+      "meaning": "TON verzögert das Einschalten. TOF hält nach Wegfall des Signals den Ausgang noch für die Zeitvorgabe aktiv.",
+      "example": "Ein Lüfternachlauf ist ein typischer TOF-Fall.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "Hysterese",
+      "lesson": "7-3",
+      "meaning": "Zwischen den Schaltgrenzen hängt der Ausgang vom vorherigen Zustand ab.",
+      "example": "Die Pumpe kann bei 50 % sowohl ein als auch aus sein.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "Frequenzumrichter · FU",
+      "lesson": "8-6",
+      "meaning": "Erzeugt eine Wechselspannung veränderlicher Frequenz und Amplitude zur Antriebssteuerung.",
+      "example": "Eine Absenkung der Frequenz senkt die Drehfelddrehzahl.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "JAZ und COP",
+      "lesson": "10-2",
+      "meaning": "Die JAZ bilanziert ein Jahr. Der COP beschreibt einen Betriebspunkt.",
+      "example": "Ein guter COP bei milder Außentemperatur ist noch keine Jahresprognose.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "kWp und MPP",
+      "lesson": "11-1",
+      "meaning": "kWp bezeichnet PV-Nennleistung unter Prüfbedingungen. Im MPP ist die Leistung für aktuelle Bedingungen maximal.",
+      "example": "Ein MPP-Tracker verändert den Arbeitspunkt bei wechselnder Einstrahlung.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "USV",
+      "lesson": "11-3",
+      "meaning": "Eine unterbrechungsfreie Stromversorgung überbrückt Netzstörungen für definierte Lasten.",
+      "example": "Die zulässige Last und die Überbrückungsdauer müssen getrennt betrachtet werden.",
+      "group": "Digital & Energie"
+    },
+    {
+      "symbol": "",
+      "title": "BIM",
+      "lesson": "13-0",
+      "meaning": "Eine Methode zur gemeinsamen Nutzung strukturierter Bauwerksinformationen.",
+      "example": "Eine Objektkennung verbindet Plan, Gerätedaten und Prüfunterlagen.",
+      "group": "Digital & Energie"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NRW · Bildungsplan Elektroniker",
+      "url": "https://www.qua-lis.nrw.de/system/files/media/document/file/elektroniker.pdf",
+      "fields": []
+    },
+    {
+      "title": "KMK · Rahmenlehrplan",
+      "url": "https://www.kmk.org/fileadmin/Dateien/pdf/Bildung/BeruflicheBildung/rlp/Elektroniker-20-12-18-mEL.pdf",
+      "fields": []
+    },
+    {
+      "title": "BIBB · Ausbildung gestalten",
+      "url": "https://www.bibb.de/dienst/publikationen/de/17455",
+      "fields": []
+    },
+    {
+      "title": "ElekAusbV · §§ 6 bis 15 und Anlage",
+      "url": "https://www.gesetze-im-internet.de/elekausbv_2021/",
+      "fields": []
+    },
+    {
+      "title": "DGUV · Fünf Sicherheitsregeln",
+      "url": "https://aug.dguv.de/wp-content/uploads/2025/07/Aushang_Regeln_elektrische_Anlagen.pdf",
+      "fields": []
+    },
+    {
+      "title": "DKE · Erstprüfung",
+      "url": "https://www.dke.de/de/normen-standards/dokument?id=7089969&type=dke%7Cdokument",
+      "fields": [
+        2,
+        5,
+        6,
+        12,
+        13
+      ]
+    },
+    {
+      "title": "DGUV · Wiederkehrende Prüfungen",
+      "url": "https://publikationen.dguv.de/widgets/pdf/download/article/2879",
+      "fields": [
+        2,
+        5,
+        6,
+        13
+      ]
+    },
+    {
+      "title": "BG BAU · Asbest",
+      "url": "https://www.bgbau.de/service/angebote/medien-center-suche/medium/asbest-und-deine-gesundheit",
+      "fields": [
+        2
+      ]
+    },
+    {
+      "title": "Eaton · FI/LS",
+      "url": "https://www.eaton.com/de/de-de/support/faq/schutz-und-leistungsschalter/fi-ls-kombischalter.html",
+      "fields": [
+        5,
+        6
+      ]
+    },
+    {
+      "title": "LEIFIphysik · Effektivwerte",
+      "url": "https://www.leifiphysik.de/elektrizitaetslehre/wechselstromtechnik/grundwissen/effektivwerte-von-wechselstrom-und-spannung",
+      "fields": [
+        1,
+        5
+      ]
+    },
+    {
+      "title": "Elektronik-Kompendium · Wechselstrom",
+      "url": "https://www.elektronik-kompendium.de/sites/formeln/wechselstrom",
+      "fields": [
+        1,
+        5,
+        8
+      ]
+    },
+    {
+      "title": "Elektronik-Kompendium · IPv4",
+      "url": "https://www.elektronik-kompendium.de/sites/net/2011091.htm",
+      "fields": [
+        4
+      ]
+    },
+    {
+      "title": "SEW-Eurodrive · Drehstrommotoren",
+      "url": "https://www.sew-eurodrive.de/produkte/motoren/drehstrommotoren-asynchronmotoren.html",
+      "fields": [
+        8
+      ]
+    },
+    {
+      "title": "KNX · Adressierung",
+      "url": "https://support.knx.org/hc/de/articles/360018775719-Physikalische-Adresse",
+      "fields": [
+        9
+      ]
+    },
+    {
+      "title": "DALI Alliance · Funktionen",
+      "url": "https://www.dali-alliance.org/dali/keyfeatures.html",
+      "fields": [
+        9
+      ]
+    },
+    {
+      "title": "licht.de · Beleuchtungsstärke",
+      "url": "https://www.licht.de/de/grundlagen/lichtlexikon/details-lichtlexikon/beleuchtungsstaerke",
+      "fields": [
+        10,
+        12
+      ]
+    },
+    {
+      "title": "Verbraucherzentrale · Photovoltaik",
+      "url": "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574",
+      "fields": [
+        11
+      ]
+    },
+    {
+      "title": "Bundesnetzagentur · Elektromobilität",
+      "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/E_Mobilitaet/_faq/Wallbox_table.html",
+      "fields": [
+        11,
+        12
+      ]
+    },
+    {
+      "title": "BBiG · Pflichten und Probezeit",
+      "url": "https://www.gesetze-im-internet.de/bbig_2005/",
+      "fields": [
+        14
+      ]
+    },
+    {
+      "title": "BGB · Kaufvertrag",
+      "url": "https://www.gesetze-im-internet.de/bgb/__433.html",
+      "fields": [
+        14
+      ]
+    },
+    {
+      "title": "BGB · Werkvertrag",
+      "url": "https://www.gesetze-im-internet.de/bgb/__631.html",
+      "fields": [
+        14
+      ]
+    },
+    {
+      "title": "Tarifvertragsgesetz · Parteien",
+      "url": "https://www.gesetze-im-internet.de/tvg/__2.html",
+      "fields": [
+        15
+      ]
+    },
+    {
+      "title": "Schulz von Thun · Kommunikationsquadrat",
+      "url": "https://www.schulz-von-thun.de/die-modelle/das-kommunikationsquadrat",
+      "fields": [
+        15
+      ]
+    }
+  ]
+}
