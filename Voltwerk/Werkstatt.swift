@@ -55,7 +55,10 @@ struct WireBoard:View{
     @State private var wires=Set<Lead>()
     @State private var undo=[Set<Lead>]()
     @State private var pending:Int?
-    @State private var mask=0,message="",solved=false,preview=false
+    @State private var mask=0
+    @State private var message=""
+    @State private var solved=false
+    @State private var preview=false
     var displayed:Set<Lead>{preview ? board.example:wires}
     var result:Int{board.output(displayed,mask)}
     var height:CGFloat{CGFloat(board.count)*91+152}

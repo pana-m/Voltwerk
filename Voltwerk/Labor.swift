@@ -14,7 +14,8 @@ struct LabPanel:View{
     let model:Instrument,job:Job?
     var completed:(()->Void)?
     @State private var test:Experiment
-    @State private var checked=false,pause=false
+    @State private var checked=false
+    @State private var pause=false
     @Environment(\.accessibilityReduceMotion) var reduced
     init(model:Instrument,job:Job?=nil,completed:(()->Void)?=nil){
         self.model=model;self.job=job;self.completed=completed;_test=State(initialValue:Experiment(model))
@@ -77,7 +78,7 @@ struct Plot:View{
     let e:Experiment,time:Double
     var body:some View{Canvas{context,size in draw(context,size)}}
     func draw(_ input:GraphicsContext,_ size:CGSize){
-        var ctx=input
+        let ctx=input
         let w=Double(size.width),h=Double(size.height)
         let x=e.x,y=e.y,z=e.z
         func line(_ a:Double,_ b:Double,_ c:Double,_ d:Double,_ color:Color=ink,_ width:Double=2,_ dashed:Bool=false){

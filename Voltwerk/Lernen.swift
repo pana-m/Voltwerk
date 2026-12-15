@@ -188,7 +188,8 @@ struct TermView:View{
 }
 struct SymbolPractice:View{
     @State private var symbols=book.terms.filter{!$0.symbol.isEmpty}.shuffled()
-    @State private var index=0,score=0
+    @State private var index=0
+    @State private var score=0
     var body:some View{
         Paper{
             if index<8{

@@ -83,7 +83,11 @@ struct Calculation{
     }
 }
 struct MathsView:View {
-    @State private var n=0,task=Calculation.make(0),text="",checked=false,show=false
+    @State private var n=0
+    @State private var task=Calculation.make(0)
+    @State private var text=""
+    @State private var checked=false
+    @State private var show=false
     @FocusState private var focused:Bool
     var input:Double?{Double(text.trimmingCharacters(in:.whitespacesAndNewlines).replacingOccurrences(of:",",with:"."))}
     func newTask(){task=Calculation.make(n);text="";checked=false;show=false;focused=false}
